@@ -10,29 +10,29 @@ Identify the actors using the application.
 Identify and model the use cases in a use case diagram.
 
 
-### Use Case Diagram of the Mister ED EHR System
+### Use Case Diagram
 ![UML Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/UML_Diagram.drawio.png?raw=true)
 
 ***
 Document use cases textually using [this guideline and template](https://www.bredemeyer.com/pdf_files/use_case.pdf). (You should have at least as many use cases as you have group members. Otherwise, your system is likely too simple to get full marks.)
 
-### Use Case #1: *title/description*
+**Use Case #1:** *title/description*
 
 ***
 
-### Use Case #2: *title/description*
+**Use Case #2:** *title/description*
 
 ***
 
-### Use Case #3: *title/description*
+**Use Case #3:** *title/description*
 
 ***
 
-### Use Case #4: *title/description*
+**Use Case #4:** *title/description*
 
 ***
 
-### Use Case #5: *title/description*
+**Use Case #5:** *title/description*
 
 
 ***
