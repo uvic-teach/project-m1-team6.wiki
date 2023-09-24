@@ -12,6 +12,7 @@ Identify and model the use cases in a use case diagram.
 
 ### Use Case Diagram
 ![UML Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/UML_Diagram.drawio.png?raw=true)
+[Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2FUML_Diagram.drawio.png)
 
 ***
 Document use cases textually using [this guideline and template](https://www.bredemeyer.com/pdf_files/use_case.pdf). (You should have at least as many use cases as you have group members. Otherwise, your system is likely too simple to get full marks.)
