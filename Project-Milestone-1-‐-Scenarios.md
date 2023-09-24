@@ -8,7 +8,8 @@ Identify and model the use cases in a use case diagram. Document use cases textu
 
 We recommend using Draw.io with GitHub integration. https://github.com/jgraph/drawio-github
 
-![Image Alt Text](/Mister_Ed_UML_Diagram.drawio)
+![Diagram](UML_Diagram.drawio.png)
+UML Diagram of the Mister Ed EHR System
 
 ### 3. Contributions
 Summarize the contributions made by each team member. (Point out the sections / parts that each group member was "most responsible" for.)
