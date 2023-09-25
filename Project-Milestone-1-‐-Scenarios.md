@@ -82,7 +82,32 @@ For a more serious CTAS 3 Patient:
 
 ***
 
-### **Use Case #3:** *title/description*
+### **Use Case #3:** *(Emila)*
+**Title: Patient takes over the counter medication**
+
+**Description:**
+Patient uses Mister ED, goes through triage, and takes medication.
+
+**Actors:**
+Patient
+
+**Assumptions:**
+1. Patient has a device and can connect to the internet.
+
+**Steps:**
+1. Patient enters MISTER ED site
+2. Patient Logs into their account: If no account exists, patient creates one then logs in
+3. Patient enters the Virtual Triage
+4. Patient is asked questions about their condition
+5. Patient answers questions
+6. Virtual Triage determines the Patient is to take over the counter medication
+
+**Variations: (optional)**
+
+**Non-function: (optional)**
+
+**Issues:**
+1. Can a patient be told over the counter medication is not necessary? Or to wait for symptoms to pass? 
 
 ***
 
