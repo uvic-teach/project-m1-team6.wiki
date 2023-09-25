@@ -21,16 +21,44 @@ Document use cases textually using [this guideline and template](https://www.bre
 
 ***
 
-### **Use Case #2:** *title/description*
+### **Use Case #2:** *title/description* *(Oliver)*
 **Title: CTAS3 Patient uses Virtual Triage**
 
 **Description:**
 A Patient who requires urgent care uses MISTER ED, the Patient is told to visit the ER
+
 **Actors**
 Patient
+
 **Assumptions**
 1. Patient can use MISTER ED
 2. Patient would be classified as CTAS3 by MISTER ED
+
+**Steps**
+1. Patient enters MISTER ED site
+2. Patient Logs into their account: If no account exists, patient registers one then logs in
+3. Patient enters the Virtual Triage
+4. Patient is asked questions about their condition
+5. Patient answers questions
+6. Virtual Triage determines the Patient is CTAS 3
+7. MISTER ED routes Patient to ED process
+8. Patient is shown the best ED to visit
+9. Patient chooses an ED
+10. Patient uses Book Appointment Online for the chosen ED
+11. Patient is given confirmation of their appointment
+12. Patient can now visit the ED at the appointed time
+
+**Variations**
+For a more serious CTAS 3 Patient:
+7. Patient Is told to report to the chosen ED for an in person triage, ED is sent data from virtual triage session
+8. MISTER ED is not used after this point
+9. Patient can be admitted directly to the ED after their in person triage
+
+**Non-function (optional)**
+
+**Issues**
+1. Would a more serious CTAS 3 Patient be better served by referring them to call 911? 
+
 ***
 
 ### **Use Case #3:** *title/description*
