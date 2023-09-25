@@ -95,7 +95,7 @@ Patient
 1. Patient has a device and can connect to the internet.
 
 **Steps:**
-1. Patient enters MISTER ED site
+1. Patient enters Mister ED site
 2. Patient Logs into their account: If no account exists, patient creates one then logs in
 3. Patient enters the Virtual Triage
 4. Patient is asked questions about their condition
@@ -111,8 +111,33 @@ Patient
 
 ***
 
-### **Use Case #4:** *title/description*
+### **Use Case #4:** *(Emila)*
+**Title: Patient contacts nurse/clinician**
 
+**Description:**
+Patient uses Mister ED, goes through triage, and contacts nurse/clinician.
+
+**Actors:**
+Patient, Nurse
+
+**Assumptions:**
+1. Patient and nurse have a device and can connect to the internet.
+
+**Steps:**
+1. Patient enters Mister ED site
+2. Patient Logs into their account: If no account exists, patient creates one then logs in
+3. Patient enters the Virtual Triage
+4. Patient is asked questions about their condition
+5. Patient answers questions
+6. Virtual Triage determines the Patient is to contact nurse/clinician
+7. Nurse connects virtually to the Patient: if the nurse is not already logged into Mister ED, nurse will log in. 
+
+**Variations: (optional)**
+
+**Non-function: (optional)**
+
+**Issues:**
+1. If Mister ED has a long queue to contact nurse/clinician, can the patient schedule a call time for later? 
 ***
 
 ### **Use Case #5:** *title/description*
