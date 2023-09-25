@@ -23,6 +23,7 @@ Document use cases textually using [this guideline and template](https://www.bre
 
 ### **Use Case #2:** *title/description*
 **Title: CTAS3 Patient uses Virtual Triage**
+
 **Description:**
 A Patient who requires urgent care uses MISTER ED, the Patient is told to visit the ER
 **Actors**
