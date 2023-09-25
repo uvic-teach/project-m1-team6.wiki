@@ -17,7 +17,26 @@ Identify and model the use cases in a use case diagram.
 ***
 Document use cases textually using [this guideline and template](https://www.bredemeyer.com/pdf_files/use_case.pdf). (You should have at least as many use cases as you have group members. Otherwise, your system is likely too simple to get full marks.)
 
-### **Use Case #1:** *title/description*
+### **Use Case #1:** *(Salma)*
+**Title: A patient visits ED through in person triage**
+
+**Description:**
+A patient undergoes a virtual triage which results in the need of an in-person triage, the in-person triage nurse decides that the patient needs to visit an ED so she books an appointment.
+
+**Actors:**
+Patient, Nurse
+
+**Assumptions:**
+1. Patient has a device, Internet and a Mister ED account.
+2. Available transportation to reach ED
+
+**Steps:**
+
+**Variations:**
+
+**Non-function: (optional)**
+
+**Issues:**
 
 ***
 
