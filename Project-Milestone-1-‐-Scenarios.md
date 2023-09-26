@@ -185,6 +185,42 @@ Patient, Triage Nurse
 If the condition worsens while at home, the patient is farther away from care.
 ***
 
+### **Use Case #6:** *(Oliver)*
+**Title: CTAS2 Patient uses Virtual Triage**
+
+**Description:**
+A Patient who requires emergent care and immediate medical intervention uses MISTER ED, the Patient is told to call 911 or go to an ED immediately
+
+**Actors:**
+Patient
+
+**Assumptions:**
+1. Patient can use MISTER ED
+2. Patient would be classified as CTAS2 by MISTER ED
+
+**Steps:**
+1. Patient enters MISTER ED site
+2. Patient Logs into their account: If no account exists, patient registers one then logs in
+3. Patient enters the Virtual Triage
+4. Patient is asked questions about their condition
+5. Patient answers questions
+6. Virtual Triage determines the Patient is CTAS2
+7. MISTER ED directs Patient to call 911 immediately
+8. IF this is not possible, MISTER ED routes Patient to ED process
+9. Patient is shown the best ED to visit
+10. Patient chooses an ED
+8. Patient Is told to report to the chosen ED for an in person triage, ED is sent data from virtual triage session
+9. MISTER ED is not used after this point
+10. Patient can be admitted directly to the ED after their in person triage
+
+**Variations: (optional)**
+
+**Non-function: (optional)**
+
+**Issues:**
+1. Can MISTER ED call 911 for the patient if needed through VOIP?
+
+***
 
 ## 3. Contributions
 
@@ -192,7 +228,7 @@ Salma: Use case diagram, System description, Use case 1
 
 Emila: Use case diagram, Use case 3, Use case 4
 
-Oliver: Use case diagram, Use case 2
+Oliver: Use case diagram, Use case 2, Use case 6
 
 Kai: Use case diagram and integration, Repo/wiki setup
 
