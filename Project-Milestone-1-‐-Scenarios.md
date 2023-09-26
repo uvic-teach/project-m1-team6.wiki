@@ -182,7 +182,6 @@ Patient, Triage Nurse
 
 
 ## 3. Contributions
-Summarize the contributions made by each team member. (Point out the sections / parts that each group member was "most responsible" for.)
 
 Salma: Use case diagram, System description, Use case 1
 
