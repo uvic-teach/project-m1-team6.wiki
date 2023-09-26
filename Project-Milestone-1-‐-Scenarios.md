@@ -43,11 +43,12 @@ a. Patient answers virtual triage questions.
 
 
 **Variations:**
-1. After the in-person triage, if the patient's case is very urgent then they might be admitted to the ED right away without having to book an appointment.
+7. After the in-person triage, if the patient's case is very urgent then they might be admitted to the ED right away without having to book an appointment.
 
 **Non-function: (optional)**
 
 **Issues:**
+1. would the in-person triage situation be similar to visiting the ED in which the patient would still have to wait for to log before it is decided on what path they should take?
 
 ***
 
