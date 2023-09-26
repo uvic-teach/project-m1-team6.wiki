@@ -5,9 +5,7 @@ Mister ED is a system designed to address the challenges faced by crowded and ov
 However, if the virtual triage still indicates the need to visit the ED, patients can book an appointment online from their homes, rather than spending hours in the ED, and wait until they are notified it is time for their appointment. For some patients, virtual triage may not be sufficient enough, and they need to go for an in-person triage. During the in-person triage, a nurse can assess whether the patient should take an alternative course of action or if a an ED visit is necessary. If it is determined that the patient must visit the ED, an appointment will be booked for them and they can return home until it is time to see them.
 
 ## 2. Use Case View
-Identify the actors using the application.
 
-Identify and model the use cases in a use case diagram.
 
 
 ### Use Case Diagram
@@ -15,7 +13,7 @@ Identify and model the use cases in a use case diagram.
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2FUML_Diagram.drawio.png)
 
 ***
-Document use cases textually using [this guideline and template](https://www.bredemeyer.com/pdf_files/use_case.pdf). (You should have at least as many use cases as you have group members. Otherwise, your system is likely too simple to get full marks.)
+
 
 ### **Use Case #1:** *(Salma)*
 **Title: A patient visits ED through in person triage**
