@@ -177,7 +177,12 @@ Patient, Triage Nurse
 6. Patient goes home to wait for their planned appointment time.
 7. Patient returns to the ED for planned time.
 
+**Variations: (optional)**
 
+**Non-function: (optional)**
+
+**Issues:**
+If the condition worsens while at home, the patient is farther away from care.
 ***
 
 
