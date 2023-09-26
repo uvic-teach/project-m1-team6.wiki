@@ -154,6 +154,28 @@ Patient, Nurse
 ***
 
 ### **Use Case #5:** *(Julian)*
+**Title: Patient visits ED after waiting at home**
+
+**Description:**
+A patient undergoes an in-person triage and it determines that urgent care is necessary. Patient schedules an appointment and awaits visit time from the comfort of home.
+
+**Actors:**
+Patient, Triage Nurse
+
+**Assumptions:**
+1. Patient has a device, and Internet access
+2. Transportation to reach ED
+
+**Steps:**
+1. Patient accesses Mister ED website.
+2. Patient logs in.
+a. IF patient doesn’t have a Mister ED account THEN patient creates a new account and logs in
+3. Patient is directed to see nearby ED’s and their loads.
+a. Patient chooses an ED.
+4. Patient goes to ED for the in-person triage which is done by a triage nurse.
+5. Nurse decides the patient needs to visit the ED and helps the patient book an appointment.
+6. Patient goes home to wait for their planned appointment time.
+7. Patient returns to the ED for planned time.
 
 
 ***
