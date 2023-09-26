@@ -186,7 +186,7 @@ Summarize the contributions made by each team member. (Point out the sections / 
 
 Salma: Use case diagram, System description, Use case 1
 
-Emila: Use case 3, Use case 4
+Emila: Use case diagram, Use case 3, Use case 4
 
 Oliver: Use case 2
 
