@@ -187,8 +187,8 @@ Salma: Use case diagram, System description, Use case 1
 
 Emila: Use case diagram, Use case 3, Use case 4
 
-Oliver: Use case 2
+Oliver: Use case diagram, Use case 2
 
-Kai: Use case diagram, Repo/wiki setup
+Kai: Use case diagram and integration, Repo/wiki setup
 
 Julian: Use case 5
