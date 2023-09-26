@@ -31,6 +31,18 @@ Patient, Nurse
 2. Available transportation to reach ED
 
 **Steps:**
+1. Patient opens Mister ED website
+2. Patient logs in
+   a. IF patient doesn’t have a Mister ED account THEN patient creates a new account and logs in
+3. Patient goes through virtual triage
+   a. Patient answers virtual triage questions
+4. It is determined that the patient needs to go through an in-person triage at the ED.
+5. Patient is directed to see nearby ED’s and their loads and choose one of them.
+6. Patient goes to ED for the in-person triage which is done by a triage nurse
+7. Nurse decides the patient needs to visit the ED and helps the patient book an appointment.
+8. Patient waits for their appointment.
+9. Patient visits ED
+
 
 **Variations:**
 
