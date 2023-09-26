@@ -153,7 +153,7 @@ Patient, Nurse
 1. If Mister ED has a long queue to contact nurse/clinician, can the patient schedule a call time for later? 
 ***
 
-### **Use Case #5:** *title/description*
+### **Use Case #5:** *(Julian)*
 
 
 ***
