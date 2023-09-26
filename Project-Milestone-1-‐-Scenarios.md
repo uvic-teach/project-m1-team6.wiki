@@ -169,9 +169,9 @@ Patient, Triage Nurse
 **Steps:**
 1. Patient accesses Mister ED website.
 2. Patient logs in.
-   a. IF patient doesn’t have a Mister ED account THEN patient creates a new account and logs in
+    a. IF patient doesn’t have a Mister ED account THEN patient creates a new account and logs in
 3. Patient is directed to see nearby ED’s and their loads.
-   a. Patient chooses an ED.
+    a. Patient chooses an ED.
 4. Patient goes to ED for the in-person triage which is done by a triage nurse.
 5. Nurse decides the patient needs to visit the ED and helps the patient book an appointment.
 6. Patient goes home to wait for their planned appointment time.
@@ -192,4 +192,4 @@ Oliver: Use case 2
 
 Kai:
 
-Julian:
+Julian: Use case 5
