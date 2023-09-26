@@ -45,6 +45,7 @@ Patient, Nurse
 
 
 **Variations:**
+1. After the in-person triage, if the patient's case is very urgent then they might be admitted to the ED right away without having to book an appointment.
 
 **Non-function: (optional)**
 
