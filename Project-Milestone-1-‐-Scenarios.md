@@ -14,9 +14,11 @@ However, if the virtual triage still indicates the need to visit the ED, patient
 
 ***
 
+### Use Cases
 
-### **Use Case #1:** *(Salma)*
-**Title: A patient visits ED through in person triage**
+***
+
+**Use Case #1: A patient visits ED through in person triage** *(Salma)*
 
 **Description:**
 A patient undergoes a virtual triage which results in the need of an in-person triage, the in-person triage nurse decides that the patient needs to visit an ED so she books an appointment.
@@ -53,8 +55,7 @@ a. Patient answers virtual triage questions.
 
 ***
 
-### **Use Case #2:** *(Oliver)*
-**Title: CTAS3 Patient uses Virtual Triage**
+ **Use Case #2: CTAS3 Patient uses Virtual Triage** *(Oliver)*
 
 **Description:**
 A Patient who requires urgent care uses MISTER ED, the Patient is told to visit the ER
@@ -95,8 +96,8 @@ For a more serious CTAS 3 Patient:
 
 ***
 
-### **Use Case #3:** *(Emila)*
-**Title: Patient takes over the counter medication**
+ **Use Case #3: Patient takes over the counter medication** *(Emila)*
+Patient takes over the counter medication**
 
 **Description:**
 Patient uses Mister ED, goes through triage, and takes medication.
@@ -124,8 +125,7 @@ Patient
 
 ***
 
-### **Use Case #4:** *(Emila)*
-**Title: Patient contacts nurse/clinician**
+ **Use Case #4: Patient contacts nurse/clinician** *(Emila)*
 
 **Description:**
 Patient uses Mister ED, goes through triage, and contacts nurse/clinician.
@@ -153,8 +153,7 @@ Patient, Nurse
 1. If Mister ED has a long queue to contact nurse/clinician, can the patient schedule a call time for later? 
 ***
 
-### **Use Case #5:** *(Julian)*
-**Title: Patient visits ED after waiting at home**
+ **Use Case #5: Patient visits ED after waiting at home** *(Julian)*
 
 **Description:**
 A patient undergoes an in-person triage and it determines that urgent care is necessary. Patient schedules an appointment and awaits visit time from the comfort of home.
@@ -185,8 +184,10 @@ Patient, Triage Nurse
 If the condition worsens while at home, the patient is farther away from care.
 ***
 
-### **Use Case #6:** *(Oliver)*
-**Title: CTAS2 Patient uses Virtual Triage**
+ **Use Case #6: CTAS2 Patient uses Virtual Triage** *(Oliver)*
+`
+***
+`
 
 **Description:**
 A Patient who requires emergent care and immediate medical intervention uses MISTER ED, the Patient is told to call 911 or go to an ED immediately
