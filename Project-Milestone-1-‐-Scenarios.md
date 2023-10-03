@@ -97,7 +97,6 @@ For a more serious CTAS 3 Patient:
 ***
 
  **Use Case #3: Patient takes over the counter medication** *(Emila)*
-Patient takes over the counter medication**
 
 **Description:**
 Patient uses Mister ED, goes through triage, and takes medication.
