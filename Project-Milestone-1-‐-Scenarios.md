@@ -184,9 +184,6 @@ If the condition worsens while at home, the patient is farther away from care.
 ***
 
  **Use Case #6: CTAS2 Patient uses Virtual Triage** *(Oliver)*
-`
-***
-`
 
 **Description:**
 A Patient who requires emergent care and immediate medical intervention uses MISTER ED, the Patient is told to call 911 or go to an ED immediately
