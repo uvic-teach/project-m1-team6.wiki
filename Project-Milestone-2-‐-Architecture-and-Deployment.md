@@ -1,4 +1,4 @@
-1. ## Design - Component & Connector View
+## Design - Component & Connector View
 - UML Component Diagram and textual description of design explaining each microservice
 
 ![Component Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/Component_Diagram.drawio.png?raw=true)
@@ -27,12 +27,12 @@ Use Case #6: CTAS2 Patient uses Virtual Triage
 
 ***
 
-2. ## Allocation View
+## Allocation View
 - UML Deployment Diagram and textual description of chosen deployment technologies (per microservice). Describe and point out evidence that you have successfully deployment skeleton microservice stubs.
 - Team responsibility table showing which team members work on which microservice component
 
-3. ## Interface specifications
+## Interface specifications
 - Documentation for each interface or links to external site like Postman or Swaggerhub
 
-4. ## Contribution summary
+## Contribution summary
 - Explain which team member contributed what to this milestone
