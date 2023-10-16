@@ -53,7 +53,7 @@ Required interface from Account Management: `getUser`
 Required interface from ED Services: `getED`
 * `getED` provides information for the selected ED required to get appointment schedules
 
-Fields stored in the ED Appointments table: `APPOINTMENT_ID` (Primary key), `ED_ID` (Foreign Key), `USER_ID` (Foreign key), APPOINTMENT_TIME
+Fields stored in the ED Appointments table: `APPOINTMENT_ID` (Primary key), `ED_ID` (Foreign Key), `USER_ID` (Foreign key), `APPOINTMENT_TIME`
 
 
 ***
