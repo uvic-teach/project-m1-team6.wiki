@@ -20,17 +20,38 @@ Provided interfaces for users: `createUser`, `updateUser`, and `authenticateUser
 Provided interface for microservices: `getUser`
 * `getUser` provides user information required by ED Services and Appointment Booking microservices.  
 
-User fields stored in the data table: `USER_ID` (Primary Key), `USERNAME`, `FIRST_NAME`, `LAST_NAME`, `PASSWORD` (hashed), `EMAIL_ADDRESS`, and `LOCATION`
+Fields stored in the user data table: `USER_ID` (Primary Key), `USERNAME`, `FIRST_NAME`, `LAST_NAME`, `PASSWORD` (hashed), `EMAIL_ADDRESS`, and `LOCATION`
 
 
 ### ED Services
 ED Services consists of a ED database that stores information on ED locations, capacities, and wait times.
 
-Provided interfaces for users: `setLocation`, 
+Provided interfaces for users: `setLocation`, `selectED`
 * `setLocation` allows users to input their preferred location. Location can be inputted manually by the user or be grabbed from User Management using `getUser` if the user is logged in to their account
+* `selectED` allows users to select their preferred ED and display its ED information stored in the ED Database 
 
 Provided interfaces for microservices: `getED`
-* `getED` provides information on the selected ED that is used by the Appointment Booking microservice
+* `getED` provides information on the selected ED that is required by the Appointment Booking microservice
+
+Required interface from Account Management: `getUser`
+* `getUser` is required to find near-by EDs based on the user's location saved in Account Management's user database
+
+Fields stored in the ED data table: `ED_ID` (Primary Key), `ADDRESS`, `LATITUDE`, `LONGITUDE`, `CAPACITY`, and `WAIT_TIME`
+
+### Appointment Booking
+Appointment Booking consists of an appointment database and is responsible for displaying an ED's appointment schedule, booking appointments, and cancelling appointments
+
+Provided interfaces for users: `getSchedule`, `bookAppointment`, `cancelAppointment`, and `setContactInfo`
+* `getSchedule` displays the appointment schedule and availabilities of the selected ED to the user (necessary?)
+* `bookAppointment` allows users to schedule an appointment in an available time slot 
+* `cancelAppointment` allows users to cancel a scheduled appointment
+* `setContactInfo` allows users to input their preferred contact information for appointment notifications. Contact information can be inputted manually by the user or be fetched from User Management using `getUser` if the user is logged in to their account
+
+Required interface from Account Management: `getUser`
+* `getUser` is required for the user's contact information saved in Account Management's user database
+
+Required interface from ED Services: `getED`
+* `getED` provides information for the selected ED required to get appointment schedules
 
 
 
