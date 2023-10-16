@@ -10,7 +10,7 @@ This system is composed of a main website interface and three microservices. The
 
 ### User Management
 
-User management consists of a user database that stores user data and is responsible for user login, user registration.
+User Management is a subsystem consisting of a user database that stores user data and is responsible for user login, user registration.
 
 Provided interfaces for users: `createUser`, `updateUser`, and `authenticateUser`
 * `createUser` is used for user registration and allows the user to input information for the fields stored in the user database
@@ -53,7 +53,10 @@ Required interface from Account Management: `getUser`
 Required interface from ED Services: `getED`
 * `getED` provides information for the selected ED required to get appointment schedules
 
+Fields stored in the ED Appointments table: `APPOINTMENT_ID` (Primary key), `ED_ID` (Foreign Key), `USER_ID` (Foreign key), APPOINTMENT_TIME
 
+
+***
 
 
 ### Sequence Diagrams
