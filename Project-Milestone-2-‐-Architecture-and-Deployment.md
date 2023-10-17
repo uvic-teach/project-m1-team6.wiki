@@ -1,4 +1,4 @@
-## Design - Component & Connector View
+# Design - Component & Connector View
 
 
 ![Component Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/Component_Diagram.drawio.png?raw=true)
@@ -41,8 +41,8 @@ Fields stored in the ED data table: `ED_ID` (Primary Key), `ADDRESS`, `LATITUDE`
 ### Appointment Booking
 Appointment Booking consists of an appointment database and is responsible for displaying an ED's appointment schedule, booking appointments, and cancelling appointments
 
-Provided interfaces for users: `getSchedule`, `bookAppointment`, `cancelAppointment`, and `setContactInfo`
-* `getSchedule` displays the appointment schedule and availabilities of the selected ED to the user (necessary?)
+Provided interfaces for users: `getAppointments`, `bookAppointment`, `cancelAppointment`, and `setContactInfo`
+* `getAppointments` displays the appointment schedule and availabilities of the selected ED to the user 
 * `bookAppointment` allows users to schedule an appointment in an available time slot 
 * `cancelAppointment` allows users to cancel a scheduled appointment
 * `setContactInfo` allows users to input their preferred contact information for appointment notifications. Contact information can be inputted manually by the user or be fetched from User Management using `getUser` if the user is logged in to their account
