@@ -81,12 +81,12 @@ Use Case #6: CTAS2 Patient uses Virtual Triage
 
 ***
 
-## Allocation View
+# Allocation View
 - UML Deployment Diagram and textual description of chosen deployment technologies (per microservice). Describe and point out evidence that you have successfully deployment skeleton microservice stubs.
 - Team responsibility table showing which team members work on which microservice component
 
-## Interface specifications
+# Interface specifications
 - Documentation for each interface or links to external site like Postman or Swaggerhub
 
-## Contribution summary
+# Contribution summary
 - Explain which team member contributed what to this milestone
