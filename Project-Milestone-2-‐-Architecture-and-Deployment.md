@@ -93,13 +93,15 @@ This use case describes a user who logs in to the system, undergoes a virtual tr
 
 ***
 Use Case #4: Patient contacts nurse/clinician
-![Sequence Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/UC4_sequence_diagram.drawio.png?raw=true)
+![Sequence Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/UC4_Sequence_Diagram.drawio.png?raw=true)
+[Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUC4_sequence_diagram.drawio.png)
+
 
 ***
 Use Case #5: Patient visits ED after waiting at home
 
 ![Sequence Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/UC5_sequence_diagram.drawio.png?raw=true)
-[Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUC4_sequence_diagram.drawio.png)
+[Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUC5_sequence_diagram.drawio.png)
 
 Description:
 
