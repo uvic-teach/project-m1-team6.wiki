@@ -122,10 +122,13 @@ This use case sequence diagram covers use of the Mrs Ed system up to checking th
 
 # Allocation View
 - UML Deployment Diagram and textual description of chosen deployment technologies (per microservice). Describe and point out evidence that you have successfully deployment skeleton microservice stubs.
+
+
+
 - Team responsibility table showing which team members work on which microservice component
 
 | Microservice | Team Members |
-|--------------|--------------|
+|:------------:|:------------:|
 | User Management | Kai, Ollie |
 | Triage Services | Salma |
 | Appointment Booking Services | Julian, Emila |
