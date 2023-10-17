@@ -94,7 +94,7 @@ This use case describes a user who logs in to the system, undergoes a virtual tr
 ***
 Use Case #4: Patient contacts nurse/clinician
 ![Sequence Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/UC4_Sequence_Diagram.drawio.png?raw=true)
-[Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUC4_sequence_diagram.drawio.png)
+[Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUC4_Sequence_Diagram.drawio.png)
 
 
 ***
@@ -122,12 +122,6 @@ This use case sequence diagram covers use of the Mrs Ed system up to checking th
 # Allocation View
 - UML Deployment Diagram and textual description of chosen deployment technologies (per microservice). Describe and point out evidence that you have successfully deployment skeleton microservice stubs.
 - Team responsibility table showing which team members work on which microservice component
-
-| Microservice | Team Members |
-|--------------|--------------|
-| User Management | Kai, Ollie |
-| Triage Services | Salma |
-| Appointment Booking Services | Julian, Emila |
 
 # Interface specifications
 - Documentation for each interface or links to external site like Postman or Swaggerhub
