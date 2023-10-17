@@ -65,6 +65,11 @@ Sequence Diagrams for each Scenario (each use case) and textual description
 Use Case #1: A patient checks ED loads after Virtual Triage
 
 ![Use Case 1 Sequence Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/UC1_Sequence_Diagram.drawio.png?raw=true)
+[Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUC1_Sequence_Diagram.drawio.png)
+
+Description:
+
+
 
 ***
 Use Case #2: CTAS3 Patient uses Virtual Triage
@@ -79,7 +84,8 @@ This use case sequence diagram covers end to end use of the entire Mrs Ed system
 ***
 Use Case #3: Patient logs in and undergoes a virtual triage
 
-![Use Case 3 Sequence diagram](https://github.com/uvic-teach/project-m1-team6/blob/2712ee360c0fd24ce73c6699d3d7295295ee4ec8/diagrams/UC1_Sequence_Diagram.drawio.png)
+![Use Case 3 Sequence Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/UC3_Sequence_Diagram.drawio.png?raw=true)
+[Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUC3_Sequence_Diagram.drawio.png)
 
 ***
 Use Case #4: Patient contacts nurse/clinician
