@@ -69,6 +69,9 @@ Use Case #1: A patient checks ED loads after Virtual Triage
 ***
 Use Case #2: CTAS3 Patient uses Virtual Triage
 
+![Use Case #2](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/UC2_Sequence_Diagram.drawio.png?raw=true)
+[Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUC1_Sequence_Diagram.drawio.png)
+
 ***
 Use Case #3: Patient takes over the counter medication
 
