@@ -152,35 +152,33 @@ Patient, Nurse
 1. If Mister ED has a long queue to contact nurse/clinician, can the patient schedule a call time for later? 
 ***
 
-###  **Use Case #5: Patient visits ED after waiting at home** 
+###  **Use Case #5: Patient books an ED appointment without a Mrs. ED account** 
 
 **Description:**
-A patient undergoes an in-person triage and it determines that urgent care is necessary. Patient schedules an appointment and awaits visit time from the comfort of home.
+A patient goes onto Mrs ED website and books an appointment to the ED.
 
 **Actors:**
-Patient, Triage Nurse
+Patient
 
 **Assumptions:**
 1. Patient has a device, and Internet access
 2. Transportation to reach ED
 
 **Steps:**
-1. Patient accesses Mister ED website.
-2. Patient logs in.
-    a. IF patient doesn’t have a Mister ED account THEN patient creates a new account and logs in
-3. Patient is directed to see nearby ED’s and their loads.
-    a. Patient chooses an ED.
-4. Patient goes to ED for the in-person triage which is done by a triage nurse.
-5. Nurse decides the patient needs to visit the ED and helps the patient book an appointment.
-6. Patient goes home to wait for their planned appointment time.
-7. Patient returns to the ED for planned time.
+1. Patient accesses Mrs ED website as a guest user.
+2. Patient inputs their location to Mrs ED.
+3. Patient selects their desired ED.
+4. Patient selects their appointment time and enters their information (name, email, etc).
+5. Patient receives an appointment confirmation email.
+6. Patient waits for their planned appointment time.
+7. Patient goes to the ED for planned time.
 
 **Variations: (optional)**
 
 **Non-function: (optional)**
 
 **Issues:**
-If the condition worsens while at home, the patient is farther away from care.
+If the condition worsens while at home, the patient is far away from care.
 ***
 
 ###  **Use Case #6: CTAS2 Patient uses Virtual Triage** 
