@@ -92,13 +92,14 @@ Description:
 This use case describes a user who logs in to the system, undergoes a virtual triage but doesn’t need to visit the hospital or the ED after. The user opens the website and logs in. The system checks the user database to authenticate the user and then grants the user access. Then the user chooses the virtual triage option and the system fetches the triage questions and shows it to the user. Then the user answers the questions, sends the answers back and waits for the results. The results show that the user doesn’t need to visit the hospital. The user logs out and exits the website.
 
 ***
-Use Case #4: Patient contacts nurse/clinician
+Use Case #4: Patient creates a Mrs ED account
+
 ![Sequence Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/UC4_Sequence_Diagram.drawio.png?raw=true)
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUC4_Sequence_Diagram.drawio.png)
 
 
 ***
-Use Case #5: Patient visits ED after waiting at home
+Use Case #5: Patient books an ED appointment without an account
 
 ![Sequence Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/UC5_sequence_diagram.drawio.png?raw=true)
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUC5_sequence_diagram.drawio.png)
