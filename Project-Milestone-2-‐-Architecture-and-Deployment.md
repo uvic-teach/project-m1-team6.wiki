@@ -72,6 +72,10 @@ Use Case #2: CTAS3 Patient uses Virtual Triage
 ![Use Case #2](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/UC2_Sequence_Diagram.drawio.png?raw=true)
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUC2_Sequence_Diagram.drawio.png)
 
+Description:
+
+This use case sequence diagram covers end to end use of the entire Mrs Ed system. Upon visiting the Mrs ED website, the patient will register an account (if one does not already exist) and login. To do this, the frontend will communicate with the User Management microservice, which will in turn communicate with the User Database. Next, the patient will complete the virtual triage; an online questionnaire that uses a decision tree to figure out what level of care the patient requires. In this use case, the virtual triage decides that the patient should book an appointment at an ED. The patient will use the ED Services microservice to choose an ED from the ED Database that is close to them and has a low wait time. Once the ED has been chosen, the patient can use the Appointment Booking microservice to book an appointment at the chosen ED with the Appointment Database, and will receive a confirmation of their appointment. 
+
 ***
 Use Case #3: Patient logs in and undergoes a virtual triage
 
@@ -94,7 +98,7 @@ Use Case #6: CTAS2 Patient uses Virtual Triage
 
 Description:
 
-This use case sequence diagram covers use of the mrs ed system up to checking the loads of nearby EDs. Upon visiting the Mrs ED website, the user will register an account (if one does not already exist) and login. To do this, the frontend will communicate with the User Management microservice, which will in turn communicate with the User Database. Next, the patient will complete the virtual triage; an online questionnaire that uses a decision tree to figure out what level of care the patient requires. In this use case, the virtual triage decides that the patient should seek immediate care at an ED. If the patient wants to use the website to find the nearest ED, they can use the ED Services microservice to choose an ED from the ED Database that is close to them and has a low wait time. After this point, the patient leaves the mrs ed website and makes their way to the ED.
+This use case sequence diagram covers use of the Mrs Ed system up to checking the loads of nearby EDs. Upon visiting the Mrs ED website, the user will register an account (if one does not already exist) and login. To do this, the frontend will communicate with the User Management microservice, which will in turn communicate with the User Database. Next, the patient will complete the virtual triage; an online questionnaire that uses a decision tree to figure out what level of care the patient requires. In this use case, the virtual triage decides that the patient should seek immediate care at an ED. If the patient wants to use the website to find the nearest ED, they can use the ED Services microservice to choose an ED from the ED Database that is close to them and has a low wait time. After this point, the patient leaves the Mrs Ed website and makes their way to the ED.
 
 ***
 
