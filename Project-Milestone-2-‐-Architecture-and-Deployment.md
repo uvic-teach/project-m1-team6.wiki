@@ -89,7 +89,7 @@ Use Case #3: Patient logs in and undergoes a virtual triage
 
 Description:
 
-
+This use case describes a user who logs in to the system, undergoes a virtual triage but doesn’t need to visit the hospital or the ED after. The user opens the website and logs in. The system checks the user database to authenticate the user and then grants the user access. Then the user chooses the virtual triage option and the system fetches the triage questions and shows it to the user. Then the user answers the questions, sends the answers back and waits for the results. The results show that the user doesn’t need to visit the hospital. The user logs out and exits the website.
 
 ***
 Use Case #4: Patient contacts nurse/clinician
