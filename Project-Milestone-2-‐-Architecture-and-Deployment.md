@@ -106,7 +106,7 @@ Use Case #5: Patient books an ED appointment without an account
 
 Description:
 
-This sequence diagram shows the patient searching and booking an ED appointment as a guest user of Mrs ED. First, the patient goes onto the Mrs ED site, and inputs their location and radius to the ED services. The ED database will search nearby EDs within the specified radius and return the found EDs and their current loads. From there, the patient can select an ED and the Appointment Database will retrieve and return the available appointment times at the ED. Appointment booking will display the available appointment slots to the patient which will then select a time and enter in their information (i.e name, email address etc). After, the appointment will be booked and the data stored in the Appointment Database. Lastly, a confirmation email will be sent to the patient with all relevant information.
+This sequence diagram shows the patient searching and booking an ED appointment as a guest user of Mrs ED. First, the patient goes onto the Mrs ED site, and inputs their location and search radius to the ED services. The ED database will search nearby EDs within the specified radius and return the found EDs and their current loads. From there, the patient can select an ED and the Appointment Database will retrieve and return the available appointment times at the ED. Appointment booking will display the available appointment slots to the patient which will then select a time and enter in their information (i.e name, email address etc). After, the appointment will be booked and the data stored in the Appointment Database. Lastly, a confirmation email will be sent to the patient with all relevant information.
 
 ***
 Use Case #6: CTAS2 Patient uses Virtual Triage
