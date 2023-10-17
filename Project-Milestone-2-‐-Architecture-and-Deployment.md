@@ -73,7 +73,9 @@ Use Case #2: CTAS3 Patient uses Virtual Triage
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUC2_Sequence_Diagram.drawio.png)
 
 ***
-Use Case #3: Patient takes over the counter medication
+Use Case #3: Patient logs in and undergoes a virtual triage
+
+![Use Case 3 Sequence diagram](https://github.com/uvic-teach/project-m1-team6/blob/2712ee360c0fd24ce73c6699d3d7295295ee4ec8/diagrams/UC1_Sequence_Diagram.drawio.png)
 
 ***
 Use Case #4: Patient contacts nurse/clinician
