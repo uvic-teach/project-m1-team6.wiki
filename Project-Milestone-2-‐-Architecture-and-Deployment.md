@@ -77,6 +77,8 @@ Use Case #4: Patient contacts nurse/clinician
 
 ***
 Use Case #5: Patient visits ED after waiting at home
+![Component Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/UC5 sequence diagram.drawio.png?raw=true)
+[Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FComponent_Diagram.drawio.png)
 
 ***
 Use Case #6: CTAS2 Patient uses Virtual Triage
