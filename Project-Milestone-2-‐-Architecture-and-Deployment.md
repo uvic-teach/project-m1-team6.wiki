@@ -63,6 +63,7 @@ Fields stored in the ED Appointments table: `APPOINTMENT_ID` (Primary key), `ED_
 Sequence Diagrams for each Scenario (each use case) and textual description
 ***
 Use Case #1: A patient checks ED loads after Virtual Triage
+![Use Case 1 Sequence Diagram](diagrams/UC1 Sequence Diagram.drawio.png)
 
 ***
 Use Case #2: CTAS3 Patient uses Virtual Triage
