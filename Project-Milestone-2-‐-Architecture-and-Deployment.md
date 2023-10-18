@@ -130,8 +130,8 @@ This use case sequence diagram covers use of the Mrs Ed system up to checking th
 | Microservice | Team Members |
 |:------------:|:------------:|
 | User Management | Kai, Ollie |
-| Triage Services | Salma |
-| Appointment Booking Services | Julian, Emila |
+| ED Services | Salma |
+| Appointment Booking | Julian, Emila |
 
 # Interface specifications
 - Documentation for each interface or links to external site like Postman or Swaggerhub
