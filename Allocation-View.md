@@ -12,7 +12,7 @@ Once a client’s device connects to the Mrs ED website, there are REST based AP
 
 
 
-### Team Responsibility Table
+## Team Responsibility Table
 | Microservice | Team Members |
 |:------------:|:------------:|
 | User Management | Kai, Ollie |
