@@ -173,9 +173,15 @@ This use case sequence diagram covers use of the Mrs Ed system up to checking th
      - Status Code 200 (OK) - Authentication successful
      - Status Code 401 (Unauthorized) - Authentication failed
 
-### updateUser
 
 ### getUser
+- **Endpoint**: `user/get`
+  - **HTTP Method**: GET
+  - **Description**: Get information about current user
+  - **Request Parameters**: 
+  
+  - **Response**: 
+    
 
 ### searchEDs
 
