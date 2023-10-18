@@ -137,6 +137,27 @@ This use case sequence diagram covers use of the Mrs Ed system up to checking th
 # Interface specifications
 - Documentation for each interface or links to external site like Postman or Swaggerhub
 
+### createUser
+
+### authenticateUser
+
+### updateUser
+
+### getUser
+
+### setLocation
+
+### getED
+
+### getAppointments
+
+### bookAppointment
+
+### setContactInfo
+
+### cancelAppointment
+
+
 **TEMPLATE**
 
 **API Name:** WeatherInfo API
