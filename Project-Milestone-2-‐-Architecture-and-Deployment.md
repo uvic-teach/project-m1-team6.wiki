@@ -97,6 +97,7 @@ Use Case #4: Patient creates a Mrs ED account
 ![Sequence Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/UC4_Sequence_Diagram.drawio.png?raw=true)
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUC4_Sequence_Diagram.drawio.png)
 
+This sequence diagram shows a user creating an account with Mrs ED. The user starts by opening the Mrs ED website. Next, the user clicks on the “Sign Up” button and is prompted to enter account information from User Management. Upon filling out the account information, the User Database will create the user’s account. From here, the registration will either complete or fail. In the case of a successful registration, the user will be redirected to the login page and Mrs ED website will display “You have been registered!” If the registration fails, the User Management will display an error message such as username or email already used.
 
 ***
 Use Case #5: Patient books an ED appointment without an account
