@@ -18,13 +18,13 @@ However, if the virtual triage still indicates the need to visit the ED, patient
 
 ***
 
-### **Use Case #1: A patient visits ED through in person triage** 
+### **Use Case #1: A patient completes a virtual triage and checks ED loads for an in person triage** 
 
 **Description:**
-A patient undergoes a virtual triage which results in the need of an in-person triage, the in-person triage nurse decides that the patient needs to visit an ED so she books an appointment.
+A patient undergoes a virtual triage which results in the need of an in-person triage, so the patient checks the ED loads to see which of the nearby ED's are available
 
 **Actors:**
-Patient, Nurse
+Patient 
 
 **Assumptions:**
 1. Patient has a device, Internet and a Mister ED account.
@@ -38,15 +38,11 @@ a. IF patient doesn’t have a Mister ED account THEN patient creates a new acco
 a. Patient answers virtual triage questions.
 4. It is determined that the patient needs to go through an in-person triage at the ED.
 5. Patient is directed to see nearby ED’s and their loads and choose one of them.
-6. Patient goes to ED for the in-person triage which is done by a triage nurse.
-7. Nurse decides the patient needs to visit the ED and helps the patient book an appointment.
-8. Patient waits for their appointment.
-9. Patient visits ED.
 
 
 **Variations:**
 
-7. After the in-person triage, if the patient's case is very urgent then they might be admitted to the ED right away without having to book an appointment.
+4. After the virtual triage, if the patient's case is very urgent then they might be asked to come to a specific ED right away without having to check for ED loads
 
 **Non-function: (optional)**
 
