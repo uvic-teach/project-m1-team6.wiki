@@ -1,10 +1,10 @@
-## Component Diagram
+# Component Diagram
 ![Component Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/Component_Diagram.drawio.png?raw=true)
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FComponent_Diagram.drawio.png)
 
-## Description:
+## Description
 
-This system is composed of a main website interface and three microservices; User Management, ED Services, and Appointment Booking.
+This system is composed of a main website interface and three microservices; User Management, ED Services, and Appointment Booking. The description below outlines the main functions and interfaces of each microservice.
 
 ### User Management
 
@@ -56,7 +56,7 @@ Fields stored in the ED Appointments table: `APPOINTMENT_ID` (Primary key), `ED_
 ***
 
 
-### Sequence Diagrams
+# Sequence Diagrams
 Sequence Diagrams for each Scenario (each use case) and textual description
 ***
 Use Case #1: A patient checks ED loads after Virtual Triage
