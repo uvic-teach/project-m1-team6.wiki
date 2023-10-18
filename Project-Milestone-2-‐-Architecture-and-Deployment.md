@@ -228,11 +228,16 @@ This use case sequence diagram covers use of the Mrs Ed system up to checking th
 
   - **Endpoint**: `appointment/book`
   - **HTTP Method**: POST
-  - **Description**: .....
+  - **Description**: create a new appointment based on information entered by the user
   - **Request Parameters**: 
-    - .......
+    - name(string, required)
+    - email (string, required)
+    - services_card_number (integer, required)
+    - phone_number (integer, required)
   - **Response**: 
-    - ......
+    - Status Code 201 (Created) - successfully booked an appointment
+    - Status Code 400 (Bad Request) - invalid request (invalid user information)
+    - Body - Appointment ID
 
 ### setContactInfo
 
@@ -247,12 +252,14 @@ This use case sequence diagram covers use of the Mrs Ed system up to checking th
 ### cancelAppointment
 
   - **Endpoint**: `appointment/cancel`
-  - **HTTP Method**: ...
-  - **Description**: ....
+  - **HTTP Method**: DELETE
+  - **Description**: Cancel an appointment
   - **Request Parameters**: 
-    - .....
+    - appointment_id (integer, required)
   - **Response**: 
-    - ......
+    - Status Code 200 (OK) - appointment was successfully created
+    - Status Code 400 (Bad Request) - invalid request (invalid appointment ID)
+    - Status Code 404 (Not Found) - appointment id not found, couldn't delete corresponding appointment
 
 
 **TEMPLATE???**
