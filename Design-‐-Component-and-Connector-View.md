@@ -59,7 +59,7 @@ Fields stored in the ED Appointments table: `APPOINTMENT_ID` (Primary key), `ED_
 # Sequence Diagrams
 Sequence Diagrams for each Scenario (each use case) and textual description
 ***
-Use Case #1: A patient checks ED loads after Virtual Triage
+### Use Case #1: A patient checks ED loads after Virtual Triage
 
 ![Use Case 1 Sequence Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/UC1_Sequence_Diagram.drawio.png?raw=true)
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUC1_Sequence_Diagram.drawio.png)
@@ -69,7 +69,7 @@ Description:
 This use case describes a user who undergoes a virtual triage and then is asked to come to the hospital, maybe for an in person triage, etc. so this user has to check the ED loads first. The user starts by opening the website, the user doesn’t have an account so they continue as a guest without logging in. The user chooses the "virtual triage" option and the frontend page fetches the triage questions from the "virtual triage" component and shows it to the user. Then the user answers the questions, sends the answers back to the "virtual triage" component which evaluates the answers and sends back the results. The results show that the user is asked to visit the hospital for an in person triage so they have to check the ED loads in case they end up needing to visit the ED. The user chooses the to find an ED through the "Find ED" component which sends the user address to the "ED Services" microservices which fetches the right ED from the ED database. The available options are shown to the user. The user decides on which one they are going to and then they exist the website.
 
 ***
-Use Case #2: CTAS3 Patient uses Virtual Triage
+### Use Case #2: CTAS3 Patient uses Virtual Triage
 
 ![Use Case #2](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/UC2_Sequence_Diagram.drawio.png?raw=true)
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUC2_Sequence_Diagram.drawio.png)
@@ -79,7 +79,7 @@ Description:
 This use case sequence diagram covers end to end use of the entire Mrs Ed system. Upon visiting the Mrs ED website, the patient will register an account (if one does not already exist) and login. To do this, the frontend will communicate with the User Management microservice, which will in turn communicate with the User Database. Next, the patient will complete the virtual triage; an online questionnaire that uses a decision tree to figure out what level of care the patient requires. In this use case, the virtual triage decides that the patient should book an appointment at an ED. The patient will use the ED Services microservice to choose an ED from the ED Database that is close to them and has a low wait time. Once the ED has been chosen, the patient can use the Appointment Booking microservice to book an appointment at the chosen ED with the Appointment Database, and will receive a confirmation of their appointment. 
 
 ***
-Use Case #3: Patient logs in and undergoes a virtual triage
+### Use Case #3: Patient logs in and undergoes a virtual triage
 
 ![Use Case 3 Sequence Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/UC3_Sequence_Diagram.drawio.png?raw=true)
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUC3_Sequence_Diagram.drawio.png)
@@ -89,7 +89,7 @@ Description:
 This use case describes a user who logs in to the system, undergoes a virtual triage but doesn’t need to visit the hospital or the ED after. The user opens the website and logs in. The "User Management" microservice checks the user database to authenticate the user and then grants the user access. Then the user chooses the virtual triage option and the "Virtual Triage" component fetches the triage questions and shows it to the user. Then the user answers the questions, sends the answers back and waits for the results. The results show that the user doesn’t need to visit the hospital. The user logs out and exits the website.
 
 ***
-Use Case #4: Patient creates a Mrs ED account
+### Use Case #4: Patient creates a Mrs ED account
 
 ![Sequence Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/UC4_Sequence_Diagram.drawio.png?raw=true)
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUC4_Sequence_Diagram.drawio.png)
@@ -97,7 +97,7 @@ Use Case #4: Patient creates a Mrs ED account
 This sequence diagram shows a user creating an account with Mrs ED. The user starts by opening the Mrs ED website. Next, the user clicks on the “Sign Up” button and is prompted to enter account information from User Management. Upon filling out the account information, the User Database will create the user’s account. From here, the registration will either complete or fail. In the case of a successful registration, the user will be redirected to the login page and Mrs ED website will display “You have been registered!” If the registration fails, the User Management will display an error message such as username or email already used.
 
 ***
-Use Case #5: Patient books an ED appointment without an account
+### Use Case #5: Patient books an ED appointment without an account
 
 ![Sequence Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/UC5_sequence_diagram.drawio.png?raw=true)
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUC5_sequence_diagram.drawio.png)
@@ -107,7 +107,7 @@ Description:
 This sequence diagram shows the patient searching and booking an ED appointment as a guest user of Mrs ED. First, the patient goes onto the Mrs ED site, and inputs their location and search radius to the ED services. The ED database will search nearby EDs within the specified radius and return the found EDs and their current loads. From there, the patient can select an ED and the Appointment Database will retrieve and return the available appointment times at the ED. Appointment booking will display the available appointment slots to the patient which will then select a time and enter in their information (i.e name, email address etc). After, the appointment will be booked and the data stored in the Appointment Database. Lastly, a confirmation email will be sent to the patient with all relevant information.
 
 ***
-Use Case #6: CTAS2 Patient uses Virtual Triage
+### Use Case #6: CTAS2 Patient uses Virtual Triage
 
 ![Use Case #6](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/UC6_Sequence_Diagram.drawio.png?raw=true)
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUC6_Sequence_Diagram.drawio.png)
