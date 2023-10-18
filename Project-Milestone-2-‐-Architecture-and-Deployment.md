@@ -158,7 +158,7 @@ This use case sequence diagram covers use of the Mrs Ed system up to checking th
 ### cancelAppointment
 
 
-**TEMPLATE**
+**TEMPLATE???**
 
 **API Name:** WeatherInfo API
 
