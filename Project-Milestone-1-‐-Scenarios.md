@@ -92,10 +92,10 @@ For a more serious CTAS 3 Patient:
 
 ***
 
-###  **Use Case #3: Patient takes over the counter medication** 
+###  **Use Case #3: Patient logs in, undergoes a virtual triage but doesn't need to visit the ED after** 
 
 **Description:**
-Patient uses Mister ED, goes through triage, and takes medication.
+Patient uses Mister ED, goes through virtual triage, and the result shows that they don't need to visit the ED. They might just need an on counter medication, etc.
 
 **Actors:**
 Patient
@@ -116,8 +116,7 @@ Patient
 **Non-function: (optional)**
 
 **Issues:**
-1. Can a patient be told over the counter medication is not necessary? Or to wait for symptoms to pass? 
-
+1. Can a patient be told that they need to urgently come to the ED, and then it is discovered that this was an incorrect system interpretation of their case?
 ***
 
 ###  **Use Case #4: Patient contacts nurse/clinician** 
