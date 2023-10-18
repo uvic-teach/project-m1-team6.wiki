@@ -177,7 +177,7 @@ This use case sequence diagram covers use of the Mrs Ed system up to checking th
 
 ### getUser
 
-- **Endpoint**: `user/get`
+  - **Endpoint**: `user/get`
   - **HTTP Method**: GET
   - **Description**: Get information about current user
   - **Request Parameters**: 
