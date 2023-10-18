@@ -138,3 +138,13 @@ This use case sequence diagram covers use of the Mrs Ed system up to checking th
 
 # Contribution summary
 - Explain which team member contributed what to this milestone
+
+Salma:
+
+Emila:
+
+Oliver:
+
+Kai:
+
+Julian:
