@@ -68,7 +68,7 @@ Use Case #1: A patient checks ED loads after Virtual Triage
 
 Description:
 
-This use case describes a user who undergoes a virtual triage and then is asked to come to the hospital, maybe for an in person triage, etc. so this user has to check the ED loads first. The user starts by opening the website, the user doesn’t have an account so they continue as a guest without logging in. The user chooses the "virtual triage" option and the system fetches the triage questions and shows it to the user. Then the user answers the questions, sends the answers back and waits for the results. The results show that the user is asked to visit the hospital for an in person triage so they have to check the ED loads in case they end up needing to visit the ED. The user chooses the "find ED" option and then enters their address. The system requests the ED locations that are close to the user’s address. The available options are shown to the user. The user decides on which one they are going to and then they exist the website.
+This use case describes a user who undergoes a virtual triage and then is asked to come to the hospital, maybe for an in person triage, etc. so this user has to check the ED loads first. The user starts by opening the website, the user doesn’t have an account so they continue as a guest without logging in. The user chooses the "virtual triage" option and the frontend page fetches the triage questions from the "virtual triage" component and shows it to the user. Then the user answers the questions, sends the answers back to the "virtual triage" component which evaluates the answers and sends back the results. The results show that the user is asked to visit the hospital for an in person triage so they have to check the ED loads in case they end up needing to visit the ED. The user chooses the to find an ED through the "Find ED" component which sends the user address to the "ED Services" microservices which fetches the right ED from the ED database. The available options are shown to the user. The user decides on which one they are going to and then they exist the website.
 
 ***
 Use Case #2: CTAS3 Patient uses Virtual Triage
@@ -88,7 +88,7 @@ Use Case #3: Patient logs in and undergoes a virtual triage
 
 Description:
 
-This use case describes a user who logs in to the system, undergoes a virtual triage but doesn’t need to visit the hospital or the ED after. The user opens the website and logs in. The system checks the user database to authenticate the user and then grants the user access. Then the user chooses the virtual triage option and the system fetches the triage questions and shows it to the user. Then the user answers the questions, sends the answers back and waits for the results. The results show that the user doesn’t need to visit the hospital. The user logs out and exits the website.
+This use case describes a user who logs in to the system, undergoes a virtual triage but doesn’t need to visit the hospital or the ED after. The user opens the website and logs in. The "User Management" microservice checks the user database to authenticate the user and then grants the user access. Then the user chooses the virtual triage option and the "Virtual Triage" component fetches the triage questions and shows it to the user. Then the user answers the questions, sends the answers back and waits for the results. The results show that the user doesn’t need to visit the hospital. The user logs out and exits the website.
 
 ***
 Use Case #4: Patient creates a Mrs ED account
