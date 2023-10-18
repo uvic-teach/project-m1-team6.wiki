@@ -6,7 +6,8 @@
 
 ## Description:
 
-This system is composed of a main website interface and three microservices; User Management, ED Services, and Appointment Booking.
+This system is composed of a main website interface and three microservices; User Management, ED Services, and Appointment Booking. The description below outlines the main functions and interfaces of each microservice.
+
 
 ### User Management
 
