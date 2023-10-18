@@ -177,27 +177,74 @@ This use case sequence diagram covers use of the Mrs Ed system up to checking th
 
 ### getUser
 
-  - **Endpoint**: `user/get`
+  - **Endpoint**: `user/info`
   - **HTTP Method**: GET
   - **Description**: Get information about current user
   - **Request Parameters**: 
     - user_id (string, required)
   - **Response**: 
     - Status Code 200 (OK) - fetching user's information was successful
-    - Status Code 404 (NOT FOUND) - couldn't find requested user
+    - Status Code 400 (Bad Request) - invalid request (incorrect or missing user_id)
+    - Status Code 404 (Not Found) - couldn't find requested user
     - Body - User information 
 
 ### searchEDs
+
+  - **Endpoint**: `ed/search`
+  - **HTTP Method**: GET
+  - **Description**: Get available EDs according the user address
+  - **Request Parameters**: 
+    - address (string, required)
+  - **Response**: 
+    - Status Code 200 (OK) - fetching available EDs was successful
+    - Status Code 400 (Bad Request) - invalid request (incorrect or missing address)
+    - Status Code 404 (Not Found) - couldn't find any available EDs
+    - Body - list of nearby available EDs
 
 ### getED
 
 ### getAppointments
 
+  - **Endpoint**: `appointment/info`
+  - **HTTP Method**: GET
+  - **Description**: Get available EDs according the user address
+  - **Request Parameters**: 
+    - address (string, required)
+  - **Response**: 
+    - Status Code 200 (OK) - fetching available EDs was successful
+    - Status Code 400 (Bad Request) - invalid request (incorrect or missing address)
+    - Status Code 404 (Not Found) - couldn't find any available EDs
+    - Body - list of nearby available EDs
+
 ### bookAppointment
+
+  - **Endpoint**: `appointment/book`
+  - **HTTP Method**: POST
+  - **Description**: 
+  - **Request Parameters**: 
+    - 
+  - **Response**: 
+    - 
 
 ### setContactInfo
 
+- **Endpoint**: 
+  - **HTTP Method**: 
+  - **Description**: 
+  - **Request Parameters**: 
+    - 
+  - **Response**: 
+    - 
+
 ### cancelAppointment
+
+- **Endpoint**: `appointment/cancel`
+  - **HTTP Method**: 
+  - **Description**: 
+  - **Request Parameters**: 
+    - 
+  - **Response**: 
+    - 
 
 
 **TEMPLATE???**
