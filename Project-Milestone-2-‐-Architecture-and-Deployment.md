@@ -203,6 +203,14 @@ This use case sequence diagram covers use of the Mrs Ed system up to checking th
 
 ### getED
 
+- **Endpoint**: ed/info
+  - **HTTP Method**: GET
+  - **Description**: .....
+  - **Request Parameters**: 
+    - .....
+  - **Response**: 
+    - ......
+
 ### getAppointments
 
   - **Endpoint**: `appointment/info`
@@ -220,31 +228,31 @@ This use case sequence diagram covers use of the Mrs Ed system up to checking th
 
   - **Endpoint**: `appointment/book`
   - **HTTP Method**: POST
-  - **Description**: 
+  - **Description**: .....
   - **Request Parameters**: 
-    - 
+    - .......
   - **Response**: 
-    - 
+    - ......
 
 ### setContactInfo
 
 - **Endpoint**: 
-  - **HTTP Method**: 
-  - **Description**: 
+  - **HTTP Method**: ....
+  - **Description**: ....
   - **Request Parameters**: 
-    - 
+    - .....
   - **Response**: 
-    - 
+    - ....
 
 ### cancelAppointment
 
 - **Endpoint**: `appointment/cancel`
-  - **HTTP Method**: 
-  - **Description**: 
+  - **HTTP Method**: ...
+  - **Description**: ....
   - **Request Parameters**: 
-    - 
+    - .....
   - **Response**: 
-    - 
+    - ......
 
 
 **TEMPLATE???**
