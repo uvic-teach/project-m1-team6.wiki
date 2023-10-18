@@ -26,9 +26,8 @@ Fields stored in the user data table: `USER_ID` (Primary Key), `USERNAME`, `FIRS
 ### ED Services
 ED Services consists of a ED database that stores information on ED locations, capacities, and wait times.
 
-Provided interfaces for users: `setLocation`, `selectED`
-* `setLocation` allows users to input their preferred location. Location can be inputted manually by the user or be grabbed from User Management using `getUser` if the user is logged in to their account
-* `selectED` allows users to select their preferred ED and display its ED information stored in the ED Database 
+Provided interfaces for users: `searchEDs`
+* `searchEDs` allows users to input their preferred location. Location can be inputted manually by the user or be grabbed from User Management using `getUser` if the user is logged in to their account
 
 Provided interfaces for microservices: `getED`
 * `getED` provides information on the selected ED that is required by the Appointment Booking microservice
@@ -145,7 +144,7 @@ This use case sequence diagram covers use of the Mrs Ed system up to checking th
 
 ### getUser
 
-### setLocation
+### searchEDs
 
 ### getED
 
