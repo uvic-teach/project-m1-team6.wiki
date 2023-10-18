@@ -137,7 +137,7 @@ This use case sequence diagram covers use of the Mrs Ed system up to checking th
 # Interface specifications
 - Documentation for each interface or links to external site like Postman or Swaggerhub
 
-An API (Application Programming Interface) interface is a set of rules and protocols that defines how other software components or systems can interact with a particular service, library, or application. To describe an example interface for a RESTful API (which is a common type of API), let's use a fictional API for a weather service as an example:
+**TEMPLATE**
 
 **API Name:** WeatherInfo API
 
