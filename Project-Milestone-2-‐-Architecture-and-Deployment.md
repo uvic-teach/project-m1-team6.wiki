@@ -1,6 +1,6 @@
 # Design - Component & Connector View
 
-
+## Component Diagram
 ![Component Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/Component_Diagram.drawio.png?raw=true)
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FComponent_Diagram.drawio.png)
 
@@ -59,7 +59,7 @@ Fields stored in the ED Appointments table: `APPOINTMENT_ID` (Primary key), `ED_
 ***
 
 
-### Sequence Diagrams
+## Sequence Diagrams
 Sequence Diagrams for each Scenario (each use case) and textual description
 ***
 Use Case #1: A patient checks ED loads after Virtual Triage
@@ -144,7 +144,8 @@ Table displays the team members assigned to each microservice
 
 
 # Interface specifications
-- Documentation for each interface or links to external site like Postman or Swaggerhub
+
+## User Management
 
 ### createUser
   - **Endpoint**: `user/create`
@@ -193,6 +194,8 @@ Table displays the team members assigned to each microservice
     - Status Code 404 (Not Found) - couldn't find requested user
     - Body - User information 
 
+## ED Services
+
 ### searchEDs
 
   - **Endpoint**: `ed/search`
@@ -219,6 +222,7 @@ Table displays the team members assigned to each microservice
     - Status Code 404 (Not Found) - couldn't find requested ED
     - Body - ED wait time 
 
+## Appointment Booking
 ### getAppointments
 
   - **Endpoint**: `appointment/info`
@@ -275,9 +279,11 @@ Table displays the team members assigned to each microservice
     - Status Code 400 (Bad Request) - invalid request (invalid appointment ID)
     - Status Code 404 (Not Found) - appointment id not found, couldn't delete corresponding appointment
 
+***
+
 
 # Contribution summary
-
+Table detailing the contributions of each team member for Milestone 2
 
 | Team Member | Contributions |
 |:------------:|:------------|
