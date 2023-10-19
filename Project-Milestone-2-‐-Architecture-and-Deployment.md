@@ -210,7 +210,7 @@ Table displays the team members assigned to each microservice
 
   - **Endpoint**: `ed/info`
   - **HTTP Method**: GET
-  - **Description**: Get information about selected ED
+  - **Description**: Get information about selected ED for appointment booking microservice
   - **Request Parameters**: 
     - ED_ID (string, required)
   - **Response**: 
