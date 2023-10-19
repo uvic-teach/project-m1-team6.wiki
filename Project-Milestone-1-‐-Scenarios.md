@@ -51,10 +51,10 @@ a. Patient answers virtual triage questions.
 
 ***
 
-### **Use Case #2: CTAS3 Patient uses Virtual Triage** 
+### **Use Case #2: Patient logs in, completes a virtual triage, checks the ED loads and books an appointment** 
 
 **Description:**
-A Patient who requires urgent care uses MISTER ED, the Patient is told to visit the ER
+An end to End use case in which the user logs in and completes a virtual triage and then it is decided that the patient needs to visit the ED so they check the ED loads and book an books an appointment
 
 **Actors:**
 Patient
@@ -69,7 +69,7 @@ Patient
 3. Patient enters the Virtual Triage
 4. Patient is asked questions about their condition
 5. Patient answers questions
-6. Virtual Triage determines the Patient is CTAS 3
+6. Virtual Triage determines the Patient needs to visit ED
 7. MISTER ED routes Patient to ED process
 8. Patient is shown the best ED to visit
 9. Patient chooses an ED
@@ -88,7 +88,7 @@ For a more serious CTAS 3 Patient:
 **Non-function: (optional)**
 
 **Issues:**
-1. Would a more serious CTAS 3 Patient be better served by referring them to call 911? 
+1. Would a more serious case Patient be better served by referring them to call 911? 
 
 ***
 
