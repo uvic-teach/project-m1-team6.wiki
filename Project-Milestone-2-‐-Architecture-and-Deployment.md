@@ -310,7 +310,7 @@ This is just a simple example of an API interface for a weather service. Real-wo
 # Contribution summary
 - Explain which team member contributed what to this milestone
 
-Salma: Use case Sequence Diagrams 1 and 3, Interfaces Documentation
+Salma: Use case Sequence Diagrams 1 and 3, Interfaces Documentation, Modifying use cases
 
 Emila:
 
