@@ -249,13 +249,19 @@ Table displays the team members assigned to each microservice
 
 ### setContactInfo
 
-  - **Endpoint**: 
-  - **HTTP Method**: ....
-  - **Description**: ....
+  - **Endpoint**: `appointment/contact`
+  - **HTTP Method**: PUT
+  - **Description**: Add user contact info to appointment
   - **Request Parameters**: 
-    - .....
+    - USER_ID (string, required)
+    - APPOINTMENT_ID (string, required)
+    - EMAIL_ADDRESS
+    - PHONE_NUMBER
   - **Response**: 
-    - ....
+    - Status Code 200 (OK) - contact info successfully set
+    - Status Code 400 (Bad Request) - invalid request (incorrect or missing USER_ID or APPOINTMENT_ID)
+    - Status Code 404 (Not Found) - couldn't find appointment
+    - body - APPOINTMENT_ID
 
 ### cancelAppointment
 
