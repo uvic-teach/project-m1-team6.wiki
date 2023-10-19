@@ -130,9 +130,10 @@ This use case sequence diagram covers use of the Mrs Ed system up to check the l
 ### Description
 Once a client’s device connects to the Mrs ED website, there are REST based API requests that will be translated through an API gateway implemented using Azure Ocelot. The gateway acts as a way to centrally handle all api requests and distribute them to the necessary microservices in our architecture. Each microservice, i.e. the ones responsible for user management, appointment booking, and ED services, will interact with its own database schema hosted using an Azure SQL Server. The microservices will retrieve the necessary data, format it, and pass it along to be displayed to the client through the frontend (website). The microservices themselves are hosted using an Azure Container App/Container registry.
 
-
+### Deployment Skeleton for each Microservice TODO
 
 ### Team Responsibility Table
+Table displays the team members assigned to each microservice
 | Microservice | Team Members |
 |:------------:|:------------:|
 | User Management | Kai, Ollie |
