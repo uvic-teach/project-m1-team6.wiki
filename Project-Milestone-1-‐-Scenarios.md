@@ -119,25 +119,24 @@ Patient
 1. Can a patient be told that they need to urgently come to the ED, and then it is discovered that this was an incorrect system interpretation of their case?
 ***
 
-###  **Use Case #4: Patient contacts nurse/clinician** 
+###  **Use Case #4: Create an account** 
 
 **Description:**
-Patient uses Mister ED, goes through triage, and contacts nurse/clinician.
+User uses Mister ED to create a new account
 
 **Actors:**
-Patient, Nurse
+User
 
 **Assumptions:**
-1. Patient and nurse have a device and can connect to the internet.
+1. User has a device and can connect to the internet.
 
 **Steps:**
-1. Patient enters Mister ED site
-2. Patient Logs into their account: If no account exists, patient creates one then logs in
-3. Patient enters the Virtual Triage
-4. Patient is asked questions about their condition
-5. Patient answers questions
-6. Virtual Triage determines the Patient is to contact nurse/clinician
-7. Nurse connects virtually to the Patient: if the nurse is not already logged into Mister ED, nurse will log in. 
+1. User enters Mister ED site
+2. User creates a new account
+3. User enters personal information
+4. User waits for authentication
+5. An account is created successfully 
+3. User logs out and exists the website
 
 **Variations: (optional)**
 
