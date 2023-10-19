@@ -194,6 +194,8 @@ Table displays the team members assigned to each microservice
     - Status Code 404 (Not Found) - couldn't find requested user
     - Body - User information 
 
+***
+
 ## ED Services
 
 ### searchEDs
@@ -221,6 +223,8 @@ Table displays the team members assigned to each microservice
     - Status Code 400 (Bad Request) - invalid request (incorrect or missing ED_ID)
     - Status Code 404 (Not Found) - couldn't find requested ED
     - Body - ED wait time 
+
+***
 
 ## Appointment Booking
 ### getAppointments
