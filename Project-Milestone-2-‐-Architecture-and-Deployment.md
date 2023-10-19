@@ -312,7 +312,7 @@ This is just a simple example of an API interface for a weather service. Real-wo
 
 Salma: Use case Sequence Diagrams 1 and 3, Interfaces Documentation, Modifying use cases
 
-Emila:
+Emila: Use case Sequence Diagram 5, Deployment Diagram, modifying use cases
 
 Oliver:
 
