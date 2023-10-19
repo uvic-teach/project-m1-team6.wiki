@@ -6,6 +6,8 @@
 
 # Use Cases
 
+***
+
 ### **Use Case #1: A patient completes a virtual triage and checks ED loads for an in person triage** 
 
 **Description:**
@@ -39,26 +41,26 @@ a. Patient answers virtual triage questions.
 
 ***
 
-### **Use Case #2: CTAS3 Patient uses Virtual Triage** 
+### **Use Case #2: Patient logs in, completes a virtual triage, checks the ED loads and books an appointment** 
 
 **Description:**
-A Patient who requires urgent care uses MISTER ED, the Patient is told to visit the ER
+An end to End use case in which the user logs in and completes a virtual triage and then it is decided that the patient needs to visit the ED so they check the ED loads and book an appointment
 
 **Actors:**
 Patient
 
 **Assumptions:**
-1. Patient can use MISTER ED
-2. Patient would be classified as CTAS3 by MISTER ED
+1. Patient can use Mrs ED
+2. Patient would be classified as CTAS3 by Mrs ED
 
 **Steps:**
-1. Patient enters MISTER ED site
-2. Patient Logs into their account: If no account exists, patient registers one then logs in
+1. Patient enters Mrs ED site
+2. Patient Logs into their account: IF no account exists, THEN patient registers one and logs in
 3. Patient enters the Virtual Triage
 4. Patient is asked questions about their condition
 5. Patient answers questions
-6. Virtual Triage determines the Patient is CTAS 3
-7. MISTER ED routes Patient to ED process
+6. Virtual Triage determines the Patient needs to visit ED
+7. Mrs ED routes Patient to ED process
 8. Patient is shown the best ED to visit
 9. Patient chooses an ED
 10. Patient uses Book Appointment Online for the chosen ED
@@ -69,14 +71,14 @@ Patient
 
 For a more serious CTAS 3 Patient:
 
-7. Patient Is told to report to the chosen ED for an in person triage, ED is sent data from virtual triage session
-8. MISTER ED is not used after this point
+7. Patient Is told to report to the chosen ED for an in person triage
+8. Mrs ED is not used after this point
 9. Patient can be admitted directly to the ED after their in person triage
 
 **Non-function: (optional)**
 
 **Issues:**
-1. Would a more serious CTAS 3 Patient be better served by referring them to call 911? 
+1. Would a more serious case Patient be better served by referring them to call 911? 
 
 ***
 
@@ -107,25 +109,24 @@ Patient
 1. Can a patient be told that they need to urgently come to the ED, and then it is discovered that this was an incorrect system interpretation of their case?
 ***
 
-###  **Use Case #4: Patient contacts nurse/clinician** 
+###  **Use Case #4: Create an account** 
 
 **Description:**
-Patient uses Mister ED, goes through triage, and contacts nurse/clinician.
+User uses Mister ED to create a new account
 
 **Actors:**
-Patient, Nurse
+User
 
 **Assumptions:**
-1. Patient and nurse have a device and can connect to the internet.
+1. User has a device and can connect to the internet.
 
 **Steps:**
-1. Patient enters Mister ED site
-2. Patient Logs into their account: If no account exists, patient creates one then logs in
-3. Patient enters the Virtual Triage
-4. Patient is asked questions about their condition
-5. Patient answers questions
-6. Virtual Triage determines the Patient is to contact nurse/clinician
-7. Nurse connects virtually to the Patient: if the nurse is not already logged into Mister ED, nurse will log in. 
+1. User enters Mister ED site
+2. User creates a new account
+3. User enters personal information
+4. User waits for authentication
+5. An account is created successfully 
+3. User logs out and exists the website
 
 **Variations: (optional)**
 
@@ -167,28 +168,28 @@ If the condition worsens while at home, the patient is far away from care.
 ###  **Use Case #6: CTAS2 Patient uses Virtual Triage** 
 
 **Description:**
-A Patient who requires emergent care and immediate medical intervention uses MISTER ED, the Patient is told to call 911 or go to an ED immediately
+A Patient who requires emergent care and immediate medical intervention uses Mrs ED, the Patient is told to call 911 or go to an ED immediately
 
 **Actors:**
 Patient
 
 **Assumptions:**
-1. Patient can use MISTER ED
-2. Patient would be classified as CTAS2 by MISTER ED
+1. Patient can use Mrs ED
+2. Patient would be classified as CTAS2 by Mrs ED
 
 **Steps:**
-1. Patient enters MISTER ED site
-2. Patient Logs into their account: If no account exists, patient registers one then logs in
+1. Patient enters Mrs ED site
+2. Patient Logs into their account: IF no account exists, THEN patient registers one and logs in
 3. Patient enters the Virtual Triage
 4. Patient is asked questions about their condition
 5. Patient answers questions
 6. Virtual Triage determines the Patient is CTAS2
-7. MISTER ED directs Patient to call 911 immediately
-8. IF this is not possible, MISTER ED routes Patient to ED process
+7. Mrs ED directs Patient to call 911 immediately
+8. IF this is not possible, Mrs ED routes Patient to ED process
 9. Patient is shown the best ED to visit
 10. Patient chooses an ED
-8. Patient Is told to report to the chosen ED for an in person triage, ED is sent data from virtual triage session
-9. MISTER ED is not used after this point
+8. Patient is told to report to the chosen ED for an in person triage
+9. Mrs ED is not used after this point
 10. Patient can be admitted directly to the ED after their in person triage
 
 **Variations: (optional)**
@@ -196,6 +197,6 @@ Patient
 **Non-function: (optional)**
 
 **Issues:**
-1. Can MISTER ED call 911 for the patient if needed through VOIP?
+1. Can Mrs ED call 911 for the patient if needed through VOIP?
 
 ***
