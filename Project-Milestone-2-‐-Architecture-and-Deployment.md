@@ -208,13 +208,16 @@ Table displays the team members assigned to each microservice
 
 ### getED
 
-  - **Endpoint**: ed/info
+  - **Endpoint**: `ed/info`
   - **HTTP Method**: GET
-  - **Description**: .....
+  - **Description**: Get information about selected ED
   - **Request Parameters**: 
-    - .....
+    - ED_ID (string, required)
   - **Response**: 
-    - ......
+    - Status Code 200 (OK) - fetching ED information was successful
+    - Status Code 400 (Bad Request) - invalid request (incorrect or missing ED_ID)
+    - Status Code 404 (Not Found) - couldn't find requested ED
+    - Body - ED wait time 
 
 ### getAppointments
 
