@@ -283,7 +283,7 @@ Table displays the team members assigned to each microservice
 |:------------:|:------------|
 | Salma | Use case Sequence Diagrams 1 and 3, Interfaces Documentation, Modifying use cases |
 | Emila | Use case Sequence Diagram 5, Deployment Diagram, modifying use cases |
-| Oliver | Use case Sequence Diagram 2 and 6, team responsibility table |
+| Oliver | Use case Sequence Diagram 2 and 6, Interfaces Documentation, Modifying use case 6 |
 | Kai | Component Diagram and description, Wiki Setup, UC Sequence Diagram 4, Microservice interfaces, Interface Documentation |
 | Julian | Deployment Diagram Description |
 *** 
