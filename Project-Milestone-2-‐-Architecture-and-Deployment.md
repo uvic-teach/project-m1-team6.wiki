@@ -269,7 +269,7 @@ Salma: Use case Sequence Diagrams 1 and 3, Interfaces Documentation, Modifying u
 
 Emila: Use case Sequence Diagram 5, Deployment Diagram, modifying use cases
 
-Oliver:
+Oliver: Use case Sequence Diagram 2 and 6, team responsibility table
 
 Kai: 
 
