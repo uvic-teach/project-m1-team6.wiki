@@ -72,7 +72,7 @@ Description:
 This use case describes a user who undergoes a virtual triage and then is asked to come to the hospital, maybe for an in person triage, etc. so this user has to check the ED loads first. The user starts by opening the website, the user doesn’t have an account so they continue as a guest without logging in. The user chooses the "virtual triage" option and the frontend page fetches the triage questions from the "virtual triage" component and shows it to the user. Then the user answers the questions, sends the answers back to the "virtual triage" component which evaluates the answers and sends back the results. The results show that the user is asked to visit the hospital for an in person triage so they have to check the ED loads in case they end up needing to visit the ED. The user chooses the to find an ED through the "Find ED" component which sends the user address to the "ED Services" microservices which fetches the right ED from the ED database. The available options are shown to the user. The user decides on which one they are going to and then they exist the website.
 
 ***
-Use Case #2: CTAS3 Patient uses Virtual Triage
+Use Case #2: End to end 
 
 ![Use Case #2](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/UC2_Sequence_Diagram.drawio.png?raw=true)
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUC2_Sequence_Diagram.drawio.png)
