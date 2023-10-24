@@ -12,3 +12,10 @@ Welcome to the project-m1-team6 wiki!
 - [Allocation View](https://github.com/uvic-teach/project-m1-team6/wiki/Project-Milestone-2-%E2%80%90-Architecture-and-Deployment#allocation-view)
 - [Interface Specifications](https://github.com/uvic-teach/project-m1-team6/wiki/Project-Milestone-2-%E2%80%90-Architecture-and-Deployment#interface-specifications)
 - [Contribution Summary](https://github.com/uvic-teach/project-m1-team6/wiki/Project-Milestone-2-%E2%80%90-Architecture-and-Deployment#contribution-summary)
+
+## Milestone 3
+- [Incremental Contruction](https://github.com/uvic-teach/project-m1-team6/wiki/Incremental-Construction)
+- [Architecture Tactics - Availability](https://github.com/uvic-teach/project-m1-team6/wiki/Architecture-Tactics-%E2%80%90-Availability)
+- [Design Patterns](https://github.com/uvic-teach/project-m1-team6/wiki/Design-Patterns)
+- [State Models](https://github.com/uvic-teach/project-m1-team6/wiki/State-Models)
+- [Contributions](https://github.com/uvic-teach/project-m1-team6/wiki/Contributions#milestone-3)
