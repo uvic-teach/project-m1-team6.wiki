@@ -22,3 +22,10 @@
 *** 
 
 # Milestone 3: 
+| Team Member | Contributions |
+|:------------:|:------------|
+| Salma |  |
+| Emila |  |
+| Oliver |  |
+| Kai |  |
+| Julian |  |
