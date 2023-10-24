@@ -7,8 +7,8 @@ Once a client’s device connects to the Mrs ED website, there are REST based AP
 
 
 ### Describe and point out evidence that you have successfully deployment skeleton microservice stubs.
-- still need to do this!
-- show evidence of deployment for EACH microservice (include links and or screenshots)
+
+Link to Azure deployment: https://misses-ed.azurewebsites.net/
 
 
 
