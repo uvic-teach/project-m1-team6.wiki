@@ -1,4 +1,4 @@
-# Milestone 1: 
+# Milestone 1
 
 | Team Member | Contributions |
 |:------------:|:------------|
@@ -10,7 +10,7 @@
 *** 
 
 
-# Milestone 2: 
+# Milestone 2
 
 | Team Member | Contributions |
 |:------------:|:------------|
@@ -21,7 +21,7 @@
 | Julian | Deployment Diagram Description |
 *** 
 
-# Milestone 3: 
+# Milestone 3
 | Team Member | Contributions |
 |:------------:|:------------|
 | Salma |  |
