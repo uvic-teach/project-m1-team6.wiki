@@ -1,7 +1,8 @@
 ###  1. Check list 
 
 Allocation of Responsibility
-- Which units need to be highly available:
+- Which units need to be highly available: \
+Each microservice (User management, ED services, and Appointment booking)
 - Who detects/repairs/prevents failures:
 
 Coordination Model
@@ -27,7 +28,7 @@ Binding Time
 
 Choice of Technology:
 
-### 2. Architecture tactics selected 
+### 2. Selected architecture tactics 
 - Detect faults: exception detection, monitor?
 - Recover from faults: exception handling
 - Prevent faults: exception prevention
