@@ -2,14 +2,15 @@
 
 Allocation of Responsibility
 - Which units need to be highly available: \
-Each microservice (User management, ED services, and Appointment booking) as they are crucial for the system to function.
+Each microservice (User management, ED services, and Appointment booking) needs to be highly available as they are crucial for the system to function.
 - Who detects/repairs/prevents failures: \
-The
+The exception detection, exception handling, and exception prevention will detect, repair, and prevent failures.
 
 Coordination Model
 - Who coordinates work under faulty conditions: \
-The
-- Who coordinates repairs and reintroductions:
+The exception handling will coordinate work under faulty conditions.
+- Who coordinates repairs and reintroductions: \
+Database backups are locally-redundant (copies are stored in a zone). The backups can be used for repairs and reintroductions.
 
 Data Model
 - What data needs to be highly available:
