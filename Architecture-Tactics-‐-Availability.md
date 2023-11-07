@@ -2,12 +2,13 @@
 
 Allocation of Responsibility
 - Which units need to be highly available: \
-Each microservice (User management, ED services, and Appointment booking).
+Each microservice (User management, ED services, and Appointment booking) as they are crucial for the system to function.
 - Who detects/repairs/prevents failures: \
-Each microservice will detects/repairs/prevents failures that occur within their microservice.
+The
 
 Coordination Model
-- Who coordinates work under faulty conditions:
+- Who coordinates work under faulty conditions: \
+The
 - Who coordinates repairs and reintroductions:
 
 Data Model
