@@ -2,14 +2,68 @@
 - Before submission, report what was achieved in terms of the Milestone 3 goals and which adjustments you had to make to Milestone 4 goals (if any)
 
 
-## Construction Goals for Milestone 3
+# Construction Goals for Milestone 3
+
+### **User Management**
+- setup data table on database
+- create mock data in data table
+- implement interface functionality
+   - `createUser`, `updateUser`, `authenticateUser`, `getUser`
+- connect functionality to website
+- complete Use Case #3 and Use Case #4
+
+
+### **ED Services**
+- setup data table on database
+- create mock data in data table
+
+### **Appointment Scheduling**
+- setup data table on database
+- create mock data in data table
+
+### **Virtual Triage**
+- create triage questions and potential results
+- implement triage in front-end
+
+### **Front End:**
+- create visual design using Figma
+- implement basic front end design and functionality on website page
+- connection to functions and table of User Management microservice
 
 
 
-## Construction Goals for Milestone 4
+***
 
 
-## Goals Achieved for Milestone 3
+
+# Construction Goals for Milestone 4
+
+### **ED Services**
+- implement interface functionality
+   - `searchEDs`, `getED`, `getUser`
+- connect functionality to website
+- complete Use Case #1 and Use Case #2
+
+### **Appointment Scheduling**
+- implement interface functionality
+   - `getAppointments`, `bookAppointment`, `cancelAppointment`, and `setContactInfo`
+- connect functionality to website
+- complete Use Case #2 and Use Case #5
 
 
-## Adjustments to Milestone 4 Goals 
+### **Front End:**
+- implement basic front end design and functionality on website page
+- connection to ED Services and Appointment Booking interfaces and databases
+
+
+
+
+***
+
+
+# Goals Achieved for Milestone 3
+
+
+***
+
+# Adjustments to Milestone 4 Goals 
