@@ -36,7 +36,7 @@ Binding Time
 - Is availability plan working for all variations to choose from: \
 - What about binding mechanism’s availability: \
 
-Choice of Technology: \ 
+Choice of Technology: \
 Azure, SQL databases
 
 ### 2. Selected architecture tactics 
