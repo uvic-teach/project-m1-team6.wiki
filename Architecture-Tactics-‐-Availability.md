@@ -34,7 +34,9 @@ Using webapps, API’s and databases in azure makes it easy to check if the conn
 
 Binding Time
 - Is availability plan working for all variations to choose from: \
+The availability plan should work for all variations, such as the different microservices, databases and external dependencies.
 - What about binding mechanism’s availability: \
+Mechanisms executed when a decision is made may also not be available all the time. The binding mechanism is essential for the availability of the system and microservices.
 
 Choice of Technology: \
 Azure, SQL databases
