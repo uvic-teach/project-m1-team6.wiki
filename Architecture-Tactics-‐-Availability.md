@@ -1,4 +1,4 @@
-###  1. Check list 
+##  1. Check List 
 
 Allocation of Responsibility
 - Which units need to be highly available: \
@@ -41,10 +41,47 @@ Mechanisms executed when a decision is made may also not be available all the ti
 Choice of Technology: \
 Azure, SQL databases
 
-### 2. Selected architecture tactics 
+## 2. Selected Architecture Tactics 
 - Detect faults: exception detection, monitor
 - Recover from faults: exception handling
 - Prevent faults: exception prevention
 
-### 3. How this tactic is manifested in your design
-### 4. How you plan to test whether your quality attribute objective will be met
+## 3. Manifestation in Design
+
+Detect Faults:
+- Exception Detection: Implementation of monitoring services through technologies used such as Azure. Each microservice will have a monitoring system in place to detect exceptions and faults.
+
+Recover from Faults:
+- Exception Prevention: Minimize the occurrence of faults through testing, data integrity and validation mechanisms. For Appointment Scheduling and ED services, time stamps will be used to record times of scheduled appointments and ED information updates. Data for these services will be stored in their corresponding databases.
+
+
+
+
+## 4. Testing Strategy
+
+### User Management Microservice
+Testing Exception Detection:
+- Simulation of a database failure/unavailability to test the detection of the database failure and trigger of the exception handling mechanism. System logs will be monitored to check timing of detection and handling.
+
+Testing Recovery Mechanism:
+- Disrupt the connection between User Management and one of the other microservices such as Appointment Booking. Verify by monitoring recovery time and measures taken to restore proper communication.
+
+Testing Preventive Measures:
+- Introduce invalid user information to createUser and authenticateUser interfaces and confirm that the system prevents invalid registration and login. 
+
+
+### ED Services
+
+Testing Exception Detection:
+- Simulation of a failure in getting real-time ED information. View system logs and verify that the microservice detects the failure and responds appropriately using system logs.
+
+Testing Recovery Mechanism:
+- Disrupt the connection between ED Services and User Management (through the getUser interface). Verify by monitoring recovery time and measures taken to restore proper communication.
+
+Testing Preventive Measures:
+- Input invalid parameters when attempting to retrieve ED information and ensure that the microservice prevents the retrieval of ED information. Verify that the system rejects requests with incorrect parameters.
+
+
+### Appointment Booking
+
+
