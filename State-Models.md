@@ -9,6 +9,7 @@ For each microservice, describe the stateful behaviour with a UML Statemachine. 
 
 - Initial State: Starting state of the system site. This page includes options for logging in, viewing ED information, and completing the virtual triage. 
 
+- Access: This state refers to the page where a user can either choose to login or register their account. The two interfaces offered at this page are createUser for registration and authenticateUser for login.
 
 - Log-In State: This state involves the authenticateUser interface responsible for verifying the user’s login credentials. It does this by comparing the inputted credentials with the data stored in the user database. The system then transitions from the “Logging In” state to the “Logged In” state, and the user can access the system’s features based on their user permissions.
 
