@@ -3,6 +3,7 @@ For each microservice, describe the stateful behaviour with a UML Statemachine. 
 
 ## User Management State Diagram
 ![State Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/User_Managment_SD.drawio.png?raw=true)
+
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUser_Managment_SD.drawio.png)
 ### Description
 
