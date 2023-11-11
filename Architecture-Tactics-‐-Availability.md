@@ -1,4 +1,4 @@
-##  1. Check List 
+# Check List 
 
 Allocation of Responsibility
 - Which units need to be highly available: \
@@ -41,55 +41,55 @@ Mechanisms executed when a decision is made may also not be available all the ti
 Choice of Technology: \
 Azure, SQL databases
 
-## 2. Selected Architecture Tactics 
+# Selected Architecture Tactics 
 - Detect faults: exception detection, monitor
 - Recover from faults: exception handling
 - Prevent faults: exception prevention
 
-## 3. Manifestation in Design
-
-Detect Faults:
-- Exception Detection: Implementation of monitoring services through technologies used such as Azure. Each microservice will have a monitoring system in place to detect exceptions and faults.
-
-Recover from Faults:
-- Exception Prevention: Minimize the occurrence of faults through testing, data integrity and validation mechanisms. For Appointment Scheduling and ED services, time stamps will be used to record times of scheduled appointments and ED information updates. Data for these services will be stored in their corresponding databases.
 
 
 
+# Design Manifestation and Testing
 
-## 4. Testing Strategy
+## User Management 
+### Exception Detection:
+- Manifestation in Design: Implement input validation to identify and reject invalid data during registration and account update processes
+- Testing: Simulation of a database failure/unavailability to test the detection of the database failure and trigger of the exception handling mechanism. System logs will be monitored to check timing of detection and handling.
 
-### User Management Microservice
-Testing Exception Detection:
-- Simulation of a database failure/unavailability to test the detection of the database failure and trigger of the exception handling mechanism. System logs will be monitored to check timing of detection and handling.
+### Recovery Mechanism:
+- Manifestation in Design: Implement exception handling that logs events, triggers notifications, and allows the system to continue
+- Testing: Disrupt the connection between User Management and one of the other microservices such as Appointment Booking. Verify by monitoring recovery time and measures taken to restore proper communication.
 
-Testing Recovery Mechanism:
-- Disrupt the connection between User Management and one of the other microservices such as Appointment Booking. Verify by monitoring recovery time and measures taken to restore proper communication.
-
-Testing Preventive Measures:
-- Introduce invalid user information to createUser and authenticateUser interfaces and confirm that the system prevents invalid registration and login. 
-
-
-### ED Services
-
-Testing Exception Detection:
-- Simulation of a failure in getting real-time ED information. View system logs and verify that the microservice detects the failure and responds appropriately using system logs.
-
-Testing Recovery Mechanism:
-- Disrupt the connection between ED Services and User Management (through the getUser interface). Verify by monitoring recovery time and measures taken to restore proper communication.
-
-Testing Preventive Measures:
-- Input invalid parameters when attempting to retrieve ED information and ensure that the microservice prevents the retrieval of ED information. Verify that the system rejects requests with incorrect parameters.
+### Preventive Measures:
+- Manifestation in Design: Implement input validation in database so that invalid data is not stored 
+- Testing: Introduce invalid user information to createUser and authenticateUser interfaces and confirm that the system prevents invalid registration and login. 
 
 
-### Appointment Booking
+## ED Services
+### Exception Detection:
+- Manifestation in Design: Implement error-handling when ED data is unavailable with appropriate response
+- Testing: Simulation of a failure in getting real-time ED information. View system logs and verify that the microservice detects the failure and responds appropriately using system logs.
 
-Testing Exception Detection:
-- Simulation of appointment database unavailability and ensure that the microservice properly detects and handles the unavailability. Verify using logs and metrics such as time stamps to confirm the exception was handled appropriately.
+### Recovery Mechanism:
+- Manifestation in Design: Design recovery of microservice to function on its own and restore connection following communication disruptions
+- Testing: Disrupt the connection between ED Services and User Management (through the getUser interface). Verify by monitoring recovery time and measures taken to restore proper communication.
+
+### Preventive Measures:
+- Manifestation in Design: Input validation to prevent retrieval of invalid ED information
+- Testing: Input invalid parameters when attempting to retrieve ED information and ensure that the microservice prevents the retrieval of ED information. Verify that the system rejects requests with incorrect parameters.
 
 
-Testing Recovery Mechanism:
-- Disable the appointment booking microservice and evaluate how the system restores to normal function. This will be monitored by checking the system's recovery time.
+## Appointment Booking
 
-Testing Preventive Measures:
-- Input invalid parameters when attempting to book an appointment. Confirm that the system rejects/prevents the booking of appointments with invalid data (such as a past date).
+### Exception Detection:
+- Manifestation in Design: Implement checks that handle identified errors with the scheduling of appointments to ensure such issues are both detected and responded to
+- Testing: Simulation of appointment database unavailability and ensure that the microservice properly detects and handles the unavailability. Verify using logs and metrics such as time stamps to confirm the exception was handled appropriately.
+
+
+### Recovery Mechanism:
+- Manifestation in Design: Implementation of a fallback mechanism to be activated in the case of a fault. This can keep the system accessible by providing users with cached or secondary data until the system can resume normal function.
+- Testing: Disable the appointment booking microservice and evaluate how the system restores to normal function. This will be monitored by checking the system's recovery time.
+
+### Preventive Measures:
+- Manifestation in Design: Validation checks on appointment booking requests that prevents scheduling with invalid data
+- Testing: Input invalid parameters when attempting to book an appointment. Confirm that the system rejects/prevents the booking of appointments with invalid data (such as a past date).
