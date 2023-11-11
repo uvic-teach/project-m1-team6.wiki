@@ -84,4 +84,12 @@ Testing Preventive Measures:
 
 ### Appointment Booking
 
+Testing Exception Detection:
+- Simulation of appointment database unavailability and ensure that the microservice properly detects and handles the unavailability. Verify using logs and metrics such as time stamps to confirm the exception was handled appropriately.
 
+
+Testing Recovery Mechanism:
+- Disable the appointment booking microservice and evaluate how the system restores to normal function. This will be monitored by checking the system's recovery time.
+
+Testing Preventive Measures:
+- Input invalid parameters when attempting to book an appointment. Confirm that the system rejects/prevents the booking of appointments with invalid data (such as a past date).
