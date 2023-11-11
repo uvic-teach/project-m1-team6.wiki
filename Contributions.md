@@ -27,5 +27,5 @@
 | Salma |  |
 | Emila |  |
 | Oliver |  |
-| Kai |  |
-| Julian |  |
+| Kai | Architecture Tactics Testing/Manifestation, User Management State model/description, Wiki Setup, Incremental Construction Goals |
+| Julian | Database setup, |
