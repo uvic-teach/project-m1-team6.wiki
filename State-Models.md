@@ -23,11 +23,12 @@ For each microservice, describe the stateful behaviour with a UML Statemachine. 
 
 
 ## ED Services State Diagram
-### Description
 
+### Description
+![State Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/ED_Services_SD.drawio.png?raw=true)
 
 ## Appointment Booking State Diagram
-![State Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/appointment_booking.drawio.png?raw=true)
+![State Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/ED_Services_SD.drawio.png?raw=true)
 
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2Fappointment_booking.drawio.png)
 ### Description
