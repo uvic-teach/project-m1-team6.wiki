@@ -7,6 +7,19 @@ For each microservice, describe the stateful behaviour with a UML Statemachine. 
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUser_Managment_SD.drawio.png)
 ### Description
 
+- Initial State: Starting state of the system site. This page includes options for logging in, viewing ED information, and completing the virtual triage. 
+
+
+- Log-In State: This state involves the authenticateUser interface responsible for verifying the user’s login credentials. It does this by comparing the inputted credentials with the data stored in the user database. The system then transitions from the “Logging In” state to the “Logged In” state, and the user can access the system’s features based on their user permissions.
+
+- Registering Account State: The system transitions to this state when a user inputs their information to create a new account using the createUser interface.
+
+- Getting User State: The system transitions to this state when the user’s information is retrieved from the database using the getUser interface. This interface is called by the other microservices to fetch user information for a logged in user.
+
+- Updating User State: The system transitions to this state when a user updates their information in the database using the updateUser interface. This state is connected to the logged in state since a user must be logged in to update information saved to their account.
+
+- Final State: The system transitions to this state following the getUser call that either returns to the previous microservice with the user’s information or a message stating the provided user is invalid.
+
 
 ## ED Services State Diagram
 ### Description
