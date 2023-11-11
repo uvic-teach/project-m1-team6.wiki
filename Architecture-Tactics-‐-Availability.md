@@ -64,6 +64,8 @@ Azure, SQL databases
 - Manifestation in Design: Implement input validation in database so that invalid data is not stored 
 - Testing: Introduce invalid user information to createUser and authenticateUser interfaces and confirm that the system prevents invalid registration and login. 
 
+***
+
 
 ## ED Services
 ### Exception Detection:
@@ -77,6 +79,8 @@ Azure, SQL databases
 ### Preventive Measures:
 - Manifestation in Design: Input validation to prevent retrieval of invalid ED information
 - Testing: Input invalid parameters when attempting to retrieve ED information and ensure that the microservice prevents the retrieval of ED information. Verify that the system rejects requests with incorrect parameters.
+
+***
 
 
 ## Appointment Booking
