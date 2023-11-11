@@ -10,7 +10,7 @@
 - implement interface functionality
    - `createUser`, `updateUser`, `authenticateUser`, `getUser`
 - connect functionality to website
-- complete Use Case #3 and Use Case #4
+- complete functions for Use Case #3 and Use Case #4
 
 
 ### **ED Services**
