@@ -2,7 +2,7 @@
 
 | Team Member | Contributions |
 |:------------:|:------------|
-| Salma | Salma | Use case diagram, System description, Use case 1 |
+| Salma | Use case diagram, System description, Use case 1 |
 | Emila | Use case diagram, Use case 3, Use case 4 |
 | Oliver | Use case diagram, Use case 2, Use case 6 |
 | Kai | Use case diagram and integration, Repo/wiki setup |
@@ -24,7 +24,7 @@
 # Milestone 3
 | Team Member | Contributions |
 |:------------:|:------------|
-| Salma | Architecture Tactics, ED services State diagram and description, Activity Diagram and description |
+| Salma | Architecture Tactics checklist, ED services State diagram and description, Activity Diagram and description |
 | Emila |  |
 | Oliver |  |
 | Kai | Architecture Tactics Testing/Manifestation, User Management State model/description, Wiki Setup, Incremental Construction Goals |
