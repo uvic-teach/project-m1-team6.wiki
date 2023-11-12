@@ -25,13 +25,19 @@
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FED_Services_SD.drawio.png)
 
 ### Description
-Initial state: Starting point of the ED services microservice.
-Waiting for input location state: The system starts at this state in which it waits for the input location so that it finds the best available ED.
-Fetching user location from database: The transition to this state happens when the user location is available in the database so the system moves from waiting for the location to fetching the location from the database.
-Waiting for user to enter location: The transition to this state happens when the student location does not exist in the users database so the system asks the user to enter their location, and therefore moves to waiting for user to enter location state.
-Searching for EDs state: The transition to this state happens when the user location is retrieved either from the database or by the user entering it manually. now that the system has the location it is in the state of finding the best available ED location for the user.
-Displaying ED options to user: The transition to this state happens when best available ED is found and now the system moves to the state of displaying all the options to the user.
-Final state: Ending point of the ED services microservice.
+- Initial state: Starting point of the ED services microservice.
+
+- Waiting for input location state: The system starts at this state in which it waits for the input location so that it finds the best available ED.
+
+- Fetching user location from database: The transition to this state happens when the user location is available in the database so the system moves from waiting for the location to fetching the location from the database.
+
+- Waiting for user to enter location: The transition to this state happens when the student location does not exist in the users database so the system asks the user to enter their location, and therefore moves to waiting for user to enter location state.
+
+- Searching for EDs state: The transition to this state happens when the user location is retrieved either from the database or by the user entering it manually. now that the system has the location it is in the state of finding the best available ED location for the user.
+
+- Displaying ED options to user: The transition to this state happens when best available ED is found and now the system moves to the state of displaying all the options to the user.
+
+- Final state: Ending point of the ED services microservice.
 
 ### Description
 
