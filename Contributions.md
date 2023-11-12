@@ -24,7 +24,7 @@
 # Milestone 3
 | Team Member | Contributions |
 |:------------:|:------------|
-| Salma |  |
+| Salma | Architecture Tactics, ED services State diagram and description, Activity Diagram and description |
 | Emila |  |
 | Oliver |  |
 | Kai | Architecture Tactics Testing/Manifestation, User Management State model/description, Wiki Setup, Incremental Construction Goals |
