@@ -25,7 +25,7 @@
 | Team Member | Contributions |
 |:------------:|:------------|
 | Salma | Architecture Tactics checklist, ED services State diagram and description, Activity Diagram and description |
-| Emila |  |
+| Emila | Architecture Tactics checklist, ED services State diagram and description |
 | Oliver |  |
 | Kai | Architecture Tactics Testing/Manifestation, User Management State model/description, Wiki Setup, Incremental Construction Goals |
 | Julian | Database setup, |
