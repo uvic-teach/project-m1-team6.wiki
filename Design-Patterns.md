@@ -1,6 +1,6 @@
 ## Common patterns
 
-Our microservices will use the Model-View-Controller pattern (MVC) to ensure usability. The misses ed website will be made up of components that the user can interact with (views), these views will use various entities (models) which will be defined by controllers. We will also make use of State as a behavioral pattern to allow our components to change their behavior when their internal state changes.
+Our microservices will use the Model-View-Controller pattern (MVC) to ensure usability. The Ms Ed website will be made up of components that the user can interact with (views), these views will use various entities (models) which will be defined by controllers. We will also make use of State as a behavioral pattern to allow our components to change their behavior when their internal state changes.
 
 
 ## User Management
