@@ -33,7 +33,7 @@
 
 - Waiting for user to enter location: The transition to this state happens when the student location does not exist in the users database so the system asks the user to enter their location, and therefore moves to waiting for user to enter location state.
 
-- Searching for EDs state: The transition to this state happens when the user location is retrieved either from the database or by the user entering it manually. now that the system has the location it is in the state of finding the best available ED location for the user.
+- Searching for EDs state: The transition to this state happens when the user location is retrieved either from the database or by the user entering it manually. Now that the system has the location it is in the state of finding the best available ED location for the user.
 
 - Displaying ED options to user: The transition to this state happens when best available ED is found and now the system moves to the state of displaying all the options to the user.
 
@@ -46,5 +46,17 @@
 
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2Fappointment_booking.drawio.png)
 ### Description
+- Initial state: Starting state of the appointment booking services.
 
+- ED selected: Once the user inputs location and/or selects their desired ED. From here, they will be prompted with two options; cancel appointment or see available appointment times.
+
+- Cancel appointment: If the user has an existing appointment booked at their selected ED, they can choose to cancel their appointment if needed.
+
+- Show available appointment times: If the user does not have an existing appointment booked at their selected ED, the user will be shown a selection of the selected ED’s upcoming available appointment times.
+
+- Book appointment: The user can select one appointment time from the available selections and book the appointment by entering in their information. 
+
+- Return appointment status: Whether the user books an appointment or cancels an appointment, they will receive a notification of their appointment status.
+
+- Final state: The user has completed the appointment booking service and can leave Ms. Ed or choose to go to another service.
 
