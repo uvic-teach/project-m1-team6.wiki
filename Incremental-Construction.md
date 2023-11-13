@@ -9,9 +9,8 @@
 - create mock data in data table
 - implement interface functionality
    - `createUser`, `updateUser`, `authenticateUser`, `getUser`
-- connect functionality to website
+- build service/controller architecture for testing endpoints using swagger
 - complete functions for Use Case #3 and Use Case #4
-
 
 ### **ED Services**
 - setup data table on database
@@ -23,13 +22,11 @@
 
 ### **Virtual Triage**
 - create triage questions and potential results
-- implement triage in front-end
 
 ### **Front End:**
 - create visual design using Figma
 - implement basic front end design and functionality on website page
-- connection to functions and table of User Management microservice
-
+- connection to mock data using actual endpoints from the backend
 
 
 ***
