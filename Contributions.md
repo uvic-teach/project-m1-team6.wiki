@@ -26,6 +26,6 @@
 |:------------:|:------------|
 | Salma | Architecture Tactics checklist, ED services State diagram and description, Activity Diagram and description |
 | Emila | Architecture Tactics checklist, ED services State diagram and description |
-| Oliver |  |
+| Oliver | Design patterns, interface/controller implementation, frontend temporary page design|
 | Kai | Architecture Tactics Testing/Manifestation, User Management State model/description, Wiki Setup, Incremental Construction Goals |
-| Julian | Database setup, |
+| Julian | Database setup, Azure app deployment, interface implementation, constructed service for user microservice|
