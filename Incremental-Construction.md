@@ -8,6 +8,7 @@ https://github.com/islandj123/SENG350
 # Construction Goals for Milestone 3
 
 ### **User Management**
+- Deployment solution configured for all Microservices
 - setup data table on database
 - create mock data in data table
 - implement interface functionality
@@ -33,7 +34,6 @@ https://github.com/islandj123/SENG350
 
 
 ***
-
 
 
 # Construction Goals for Milestone 4
@@ -63,7 +63,41 @@ https://github.com/islandj123/SENG350
 
 # Goals Achieved for Milestone 3
 
+### **User Management**
+- Deployment solution configured for all Microservices
+- setup data table on database
+- created mock data in data table
+- implemented interface functionality
+   - `createUser`, `getUser`
+- build service/controller architecture for testing endpoints using swagger
+- complete functions for Use Case #3 and Use Case #4
+
+### **ED Services**
+- setup data table on database
+- create mock data in data table
+
+### **Appointment Scheduling**
+- setup data table on database
+- create mock data in data table
+
+### **Front End:**
+- started visual design using Figma
+- implement basic front end design and functionality on website page
+- connection to mock data using actual endpoints from the backend
 
 ***
 
-# Adjustments to Milestone 4 Goals 
+# Adjustments/Additions to Milestone 4 Goals 
+
+### **General Backend Tasks**
+- decide on security solution for logging in (OAuth 2.0 is likely)
+
+### **User Management**
+- implement functionality for `updateUser` and `authenticateUser`
+
+### **Virtual Triage**
+- create triage questions and potential results
+
+### **Front End:**
+- finish visual design using Figma
+- code the rest of the frontend design
