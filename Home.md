@@ -20,3 +20,7 @@ Welcome to the project-m1-team6 wiki!
 - [State Models](https://github.com/uvic-teach/project-m1-team6/wiki/State-Models)
 - [Activity Models](https://github.com/uvic-teach/project-m1-team6/wiki/Activity-Model)
 - [Contributions](https://github.com/uvic-teach/project-m1-team6/wiki/Contributions#milestone-3)
+
+
+## Milestone 4
+- [Architecture Documentation](https://github.com/uvic-teach/project-m1-team6/wiki/Architecture-Documentation-Package)
