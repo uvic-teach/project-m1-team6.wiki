@@ -1,3 +1,5 @@
+** for each microservice, show the module view, C&C view, and allocation view
+
 ## Primary Presentation
 TODO: Add here the diagram (or non-graphical representation) that shows the elements and relations in this view. Indicate the language or notation being used. If it's not a standard notation such as UML, add a notation key.
 
