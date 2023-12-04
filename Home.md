@@ -23,4 +23,4 @@ Welcome to the project-m1-team6 wiki!
 
 
 ## Milestone 4
-- [Architecture Documentation](https://github.com/uvic-teach/project-m1-team6/wiki/Architecture-Documentation-Package)
+- [Architecture Documentation](https://github.com/uvic-teach/project-m1-team6/wiki/Architecture-Documentation)
