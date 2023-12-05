@@ -24,3 +24,23 @@ Welcome to the project-m1-team6 wiki!
 
 ## Milestone 4
 - [Architecture Documentation](https://github.com/uvic-teach/project-m1-team6/wiki/Architecture-Documentation)
+
+The following TODOs are for Views that will each have their own wiki page with the following 5 sections: Primary Presentation, Element Catalog, Context Diagram, Variability Guide, and Rationale.
+- TODO: Module View for Mrs ED (the entire system)
+- TODO: Module View for User Management
+- TODO: Module View for ED Services
+- TODO: Module View for Appointment Booking
+
+- TODO: C&C View: Component Diagram
+- TODO: C&C View: Activity Model
+- TODO: C&C View: User Management State Model
+- TODO: C&C View: ED Services State Model
+- TODO: C&C View: Appointment Booking State Model
+
+- TODO: Allocation View: Deployment Diagram
+
+
+
+
+
+
