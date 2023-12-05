@@ -13,9 +13,15 @@ User Management is a subsystem consisting of a user database that stores user da
 
 ## ED Services
 ED Services consists of a ED database that stores information on ED locations, capacities, and wait times. Functions include:
+* search ED
+* get ED
 
 ## Appointment booking
 Appointment Booking consists of an appointment database and is responsible for displaying an ED's appointment schedule, booking appointments, and cancelling appointments. Functions include:
+* get appointment
+* book appointment 
+* cancel appointment
+* set contact information
 
 # Context Diagram
 
