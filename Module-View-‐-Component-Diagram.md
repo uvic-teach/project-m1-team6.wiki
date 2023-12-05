@@ -24,8 +24,10 @@ Appointment Booking consists of an appointment database and is responsible for d
 * set contact information
 
 # Context Diagram
-
+N/A
 
 # Variability Guide
+N/A
 
 # Rationale
+N/A
