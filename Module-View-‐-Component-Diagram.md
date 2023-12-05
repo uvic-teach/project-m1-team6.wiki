@@ -9,7 +9,7 @@ User Management is a subsystem consisting of a user database that stores user da
 * create a user 
 * update a user
 * authenticate a user
-* get a user
+* get a user, which provides user information required by ED Services and Appointment Booking microservices.
 
 ## ED Services
 ED Services consists of a ED database that stores information on ED locations, capacities, and wait times. Functions include:
