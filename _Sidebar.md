@@ -11,3 +11,4 @@
 ### [C&C View - Activity Model](https://github.com/uvic-teach/project-m1-team6/wiki/C&C-View-%E2%80%90-Activity-Model)
 ### [C&C View - User Management State Model](https://github.com/uvic-teach/project-m1-team6/wiki/C&C-View-%E2%80%90-User-Management-State-Model)
 ### [C&C View - ED Services State Model](https://github.com/uvic-teach/project-m1-team6/wiki/C&C-View-%E2%80%90-ED-Services-State-Model)
+### [C&C View - Appointment Booking State Model](https://github.com/uvic-teach/project-m1-team6/wiki/C&C-View-%E2%80%90-Appointment-Booking-State-Model)
