@@ -13,7 +13,13 @@
 - Manages user data and authentication.
 - Interfaces with other microservices for user-related information.
 
-**Key Properties**:
+**Interfaces**:
+- `createUser`: Allows user registration and input of user information.
+- `updateUser`: Enables modification of user account information.
+- `authenticateUser`: Verifies user login credentials.
+- `getUser` (for microservices): Provides user information required by other microservices.
+
+**Parameters**:
 - USER_ID (Primary Key): Unique identifier for each user.
 - USERNAME: User's login identifier.
 - FIRST_NAME: First name of the user.
@@ -21,12 +27,6 @@
 - PASSWORD (hashed): Securely stored user password.
 - EMAIL_ADDRESS: User's email contact.
 - LOCATION: Geographical location of the user.
-
-**Interfaces**:
-- `createUser`: Allows user registration and input of user information.
-- `updateUser`: Enables modification of user account information.
-- `authenticateUser`: Verifies user login credentials.
-- `getUser` (for microservices): Provides user information required by other microservices.
 
 **Behaviour Diagrams**:
 - for example: UML Sequence Diagram for createUser.
