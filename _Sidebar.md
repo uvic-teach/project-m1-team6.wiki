@@ -1,5 +1,6 @@
 # Architecture Documentation Package
 
+### [Documentation Roadmap and Overview](https://github.com/uvic-teach/project-m1-team6/wiki/Architecture-Documentation)
 ### [Module View - Mrs ED (entire system)](https://github.com/uvic-teach/project-m1-team6/wiki/Module-View-%E2%80%90-Mrs-ED-(entire-system))
 ### [Module View - User Management](https://github.com/uvic-teach/project-m1-team6/wiki/Module-View-%E2%80%90-User-Management)
 ### [Module View - ED Services](https://github.com/uvic-teach/project-m1-team6/wiki/Module-View-%E2%80%90-ED-Services)
