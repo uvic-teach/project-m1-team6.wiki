@@ -8,3 +8,4 @@
 ### [Allocation View - Deployment Diagram](https://github.com/uvic-teach/project-m1-team6/wiki/Allocation-View-%E2%80%90-Deployment-Diagram)
 
 ### [C&C View - Component Diagram](https://github.com/uvic-teach/project-m1-team6/wiki/C&C-View-%E2%80%90-Component-Diagram)
+### [C&C View - Activity Model](https://github.com/uvic-teach/project-m1-team6/wiki/C&C-View-%E2%80%90-Activity-Model)
