@@ -43,6 +43,8 @@ The following TODOs are for Views that will each have their own wiki page with t
      - See section 11.3 in "Documenting Software Architectures:Views and Beyond" for an example. 
      - Document the plan and result of this review using the 6-step process on the Wiki.
 
+- TODO: rewrite the System Description. be more direct and adjust to fit our current system
+
 
 
 
