@@ -39,6 +39,10 @@ The following TODOs are for Views that will each have their own wiki page with t
 
 - TODO: Allocation View: Deployment Diagram
 
+- TODO: Plan and conduct the review of the architecture package
+     - See section 11.3 in "Documenting Software Architectures:Views and Beyond" for an example. 
+     - Document the plan and result of this review using the 6-step process on the Wiki.
+
 
 
 
