@@ -4,6 +4,12 @@
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FED_Services_SD.drawio.png)
 
 # Element Catalog
+|Element                             | Description |
+|------------------------------------|-------------|
+|Waiting for input location          |Idle state until user performs an action or user enters an invalid location
+|Fetching user location from database|Gets data from the database
+|Searching for EDs                   |Looks for the best EDs (based on distance, wait times, etc.)
+|Displaying ED options to user       |Shows the ED results to users
 
 # Context Diagram
 N/A
