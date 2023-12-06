@@ -3,6 +3,13 @@
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2Fdeployment_diagram.drawio.png)
 
 # Element Catalog
+| Element        | Description |
+|----------------|-------------|
+|User's computer |Uses web browser to visit Mrs. ED website |
+|Mrs. ED Website |Connects by REST API to the API Gateway |
+|API Server      |Hosts API Gateway component |
+|API Gateway     |Connects by REST API to each microservice |
+|Azure Deployment|Deploys each microservice and SQL server databases|
 
 # Context Diagram
 N/A
