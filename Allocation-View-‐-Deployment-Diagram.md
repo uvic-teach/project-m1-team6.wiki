@@ -5,11 +5,13 @@
 # Element Catalog
 | Element        | Description |
 |----------------|-------------|
-|User's computer |Uses web browser to visit Mrs. ED website |
+|User's computer |Hosts web browser|
+|Web Browser     |Hosts Mrs. ED website|
 |Mrs. ED Website |Connects by REST API to the API Gateway |
 |API Server      |Hosts API Gateway component |
 |API Gateway     |Connects by REST API to each microservice |
 |Azure Deployment|Deploys each microservice and SQL server databases|
+|SQL Server Databases|Used by each microservice to store information|
 
 # Context Diagram
 N/A
