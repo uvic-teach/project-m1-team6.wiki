@@ -33,16 +33,43 @@
 - for example: UML State Machine Diagram for the lifecycle of a user account.
 
 ## ED Services
-ED Services consists of a ED database that stores information on ED locations, capacities, and wait times. Functions include:
-* search ED
-* get ED
+**Type**: Microservice
+
+**Responsibility**:
+- stores information on ED locations, capacities, and wait times
+
+**Interfaces**:
+- `searchEDs`: Uses user input to return preferred location.
+- `getED`: Provides information on the selected ED required by Appointment Booking microservice.
+- `getUser`: Uses user location to search for EDs.
+
+**Parameters**:
+- ED_ID (Primary Key): Unique identifier for each ED.
+- ADDRESS: ED's address.
+- LATITUDE: Coordinate of ED.
+- LONGITUDE: Coordinate of ED.
+- CAPACITY: Number of people.
+- WAIT_TIME: Expected time for patient to stand by.
 
 ## Appointment booking
-Appointment Booking consists of an appointment database and is responsible for displaying an ED's appointment schedule, booking appointments, and cancelling appointments. Functions include:
-* get appointment
-* book appointment 
-* cancel appointment
-* set contact information
+**Type**: Microservice
+
+**Responsibility**:
+- display ED's appointment schedule
+- book appointments
+- cancel appointments
+
+**Interfaces**:
+- `getAppointments`: Display appointment schedule and available time of the selected ED to the user.
+- `bookAppointment`: Schedule an appointment in an available time slot.
+- `cancelAppointment`: Cancel a scheduled appointment.
+- `setContactInfo`:  Input a preferred contact information for appointment notifications. This can be done manually or by using `getUser` if logged in.
+
+**Parameters**:
+- APPOINTMENT_ID (Primary key): Unique identifier for each appointment.
+- ED_ID (Foreign Key): Primary key from ED Services microservice.
+- USER_ID (Foreign key): Primary key from User Management microservice.
+- APPOINTMENT_TIME: Time of appointment.
 
 # Context Diagram
 N/A
