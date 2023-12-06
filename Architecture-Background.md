@@ -1,9 +1,9 @@
-## Problem Background
-### System Overview
-### Goals and Context
-### Significant Requirements
+# Problem Background
+## System Overview
+## Context
+## Driving Requirements
 
-## Solution Background
-### Architectural Approaches
-### Analysis Results
-### Requirements Coverage
+# Solution Background
+## Architectural Approaches
+## Analysis Results
+## Mapping Requirements to Architecture
