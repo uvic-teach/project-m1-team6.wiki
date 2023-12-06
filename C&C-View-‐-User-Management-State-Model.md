@@ -4,7 +4,18 @@
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FUser_Managment_SD.drawio.png)
 
 # Element Catalog
-
+|Element                  | Description |
+|-------------------------|-------------|
+|User Access              |Home login page 
+|Registering Account      |Creates account with username and credentials 
+|Registered               |User information is added to the database 
+|Logging in               |Authenticates user's credentials 
+|Logged in                |User's information is successfully found in database 
+|Updating User            |Inputs updated user information into the database
+|Getting User             |Gets user information
+|Completed                |User is valid and found in the database
+|Failed                   |User is not valid or not found in the database
+|Return Status Information|Returns user data or displays invalid message
 # Context Diagram
 N/A
 
