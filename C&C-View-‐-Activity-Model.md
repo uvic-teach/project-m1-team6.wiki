@@ -4,10 +4,20 @@
 [Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FActivity-Diagram.drawio.png)
 
 # Element Catalog
-* UI (Homepage)
-* User Management Microservice
-* ED Services Microservice
-* Appointment Booking Microservice
+**1. UI (Homepage)**
+
+**2. User Management Microservice**
+- user credentials undergoes authentication
+- provides user information to other microservices
+
+**3. ED Services Microservice**
+- checks EDs near user 
+- user selects desired ED
+
+**4.  Appointment Booking Microservice**
+- user books an appointment
+- microservice sends email with appointment information to user
+
 # Context Diagram
 N/A
 
