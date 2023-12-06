@@ -9,3 +9,4 @@
 
 ### [C&C View - Component Diagram](https://github.com/uvic-teach/project-m1-team6/wiki/C&C-View-%E2%80%90-Component-Diagram)
 ### [C&C View - Activity Model](https://github.com/uvic-teach/project-m1-team6/wiki/C&C-View-%E2%80%90-Activity-Model)
+### [C&C View - User Management State Model](https://github.com/uvic-teach/project-m1-team6/wiki/C&C-View-%E2%80%90-User-Management-State-Model)
