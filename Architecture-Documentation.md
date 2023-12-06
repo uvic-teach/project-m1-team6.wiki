@@ -11,48 +11,20 @@ This section is intended to describe how the documentation is organized and help
 ## How a View is Documented
 This section describes the standard organization of the architectural views included in this document. Each view is documented using five main categories; Primary Presentation, Element Catalog, Context Diagram, Variability Guide, and Rationale. See their descriptions below:
  
-### Primary Presentation:
-Purpose: 
-- Describes the primary diagram or representation using the specified language or notation.
+_**Primary Presentation**_:
+This section presents a visual representation, such as a diagram or non-graphical representation, showcasing the key elements and their relationships in the architectural view.
 
-Content: 
-- Illustrates key elements and relationships.
-- Include a notation key if using a non-standard notation.
+_**Element Catalog**_:
+The Element Catalog provides detailed entries for each element featured in the Primary Presentation. For each element, additional information and properties are provided, which includes four main subsections; Elements and their Properties, Relations and their Properties, Element Interfaces, and Element Behaviour.
 
-### Element Catalog:
+_**Context Diagram**_:
+This section includes a diagram illustrating the scope of the system within the architectural view. It distinguishes the focal part of the system and its relationships with external entities.
 
-Purpose:
-- Lists and describes main components or entities from the Primary Presentation.
+_**Variability Guide**_:
+This section includes descriptions of mechanisms allowing variability within the system, along with how and when these mechanisms may be exercised. Examples include optional components and configurable replication.
 
-Content:
-- Organized as a dictionary for each entry in the Primary Presentation.
-- Provides additional information and properties for each element.
-- Optionally includes interface specifications and behavior diagrams.
-
-### Context Diagram:
-Purpose:
-- Illustrates the represented system's scope within external entities.
-
-Content:
-- Depicts a context diagram with the system as a central box.
-- Surrounding boxes represent external entities, connected by lines.
-
-### Variability Guide:
-Purpose:
-- Describes variability mechanisms within the represented system.
-
-Content:
-- Describes mechanisms like optional components, configurable replication, and implementation choices.
-- Specifies when and how variability mechanisms may be exercised.
-
-### Rationale:
-
-Purpose:
-- Explains significant design decisions specific to this view.
-
-Content:
-- Describes rationale for decisions, rejected alternatives, assumptions, constraints, and architecturally significant requirements.
-- May include results of analysis, experiments, or other influencing factors.
+_**Rationale**_:
+This section includes a comprehensive explanation of significant design decisions specific to the represented view. This includes reasoning behind decisions, rejected alternatives, assumptions, constraints, results of analysis and experiments, and detailing of significant requirements that influenced design choices.
 
 Related Views
 TODO: Add here links to the parent view and to any children (i.e., refined) views, if they exist.
