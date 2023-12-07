@@ -78,4 +78,4 @@ N/A
 N/A
 
 # Rationale
-N/A
+This view shows a high level perspective of how the entire Mrs. ED system functions. Mrs. ED was broken into 3 microservices that service the user linearly so that each microservice can function as independently as possible. 
