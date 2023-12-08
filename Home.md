@@ -24,6 +24,7 @@ Welcome to the project-m1-team6 wiki!
 
 ## Milestone 4
 - [Architecture Documentation](https://github.com/uvic-teach/project-m1-team6/wiki/Architecture-Documentation)
+- [Review Plan](https://github.com/uvic-teach/project-m1-team6/wiki/Review-Plan)
 
 The following TODOs are for Views that will each have their own wiki page with the following 5 sections: Primary Presentation, Element Catalog, Context Diagram, Variability Guide, and Rationale.
 - TODO: Module View for Mrs ED (the entire system)
