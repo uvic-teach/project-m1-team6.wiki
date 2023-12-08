@@ -1,5 +1,8 @@
 Document the plan and result of this review using the 6-step process on the Wiki.
-**note that the AD is designed for Maintainers and the stakeholders
+
+**note that the AD is designed for Maintainers as the stakeholders
+Maintainers: Responsible for fixing bugs and providing enhancements to the system through its use (including adaptation of the system for uses not originally envisioned.) 
+
 
 # 1. Purpose of the Review
 
