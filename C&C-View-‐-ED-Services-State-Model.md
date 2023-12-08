@@ -18,3 +18,4 @@ N/A
 N/A
 
 # Rationale
+This view was designed to be as efficient as possible and minimizes the number of processes.
