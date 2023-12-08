@@ -38,5 +38,3 @@ This section includes descriptions of mechanisms allowing variability within the
 _**Rationale**_:
 This section includes a comprehensive explanation of significant design decisions specific to the represented view. This includes reasoning behind decisions, rejected alternatives, assumptions, constraints, results of analysis and experiments, and detailing of significant requirements that influenced design choices.
 
-Related Views
-TODO: Add here links to the parent view and to any children (i.e., refined) views, if they exist.
