@@ -20,6 +20,7 @@
 N/A
 
 # Variability Guide
-N/A
+This system could take in account if the user wants to access the Mr. ED system as a guest user.
 
 # Rationale
+This view ensures users are authenticated when logging in and are able to create an account.
