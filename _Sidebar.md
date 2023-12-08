@@ -15,7 +15,7 @@
 - [C&C View - ED Services State Model](https://github.com/uvic-teach/project-m1-team6/wiki/C&C-View-%E2%80%90-ED-Services-State-Model)
 - [C&C View - Appointment Booking State Model](https://github.com/uvic-teach/project-m1-team6/wiki/C&C-View-%E2%80%90-Appointment-Booking-State-Model)
 
-- ### [Allocation View - Deployment Diagram](https://github.com/uvic-teach/project-m1-team6/wiki/Allocation-View-%E2%80%90-Deployment-Diagram)
+- [Allocation View - Deployment Diagram](https://github.com/uvic-teach/project-m1-team6/wiki/Allocation-View-%E2%80%90-Deployment-Diagram)
 
 
-## Review Plan
+## [Review Plan](https://github.com/uvic-teach/project-m1-team6/wiki/Review-Plan)
