@@ -1,6 +1,6 @@
 # Documentation Roadmap and Overview
 
-This section is intended to describe how the documentation is organized and help readers of this document find desired information quickly. 
+This section is intended to describe how the documentation is organized and help readers of this document find desired information quickly. Start here and use the Architecture Documentation Sidebar to navigate through the sections of the review package.
 
 ## Purpose and Scope
 This Architecture Documentation Package aims to provide a comprehensive and insightful overview of the Mrs ED healthcare service system. Mrs ED is an online healthcare system that provides users with the ability to complete a virtual triage, view wait-times at nearby emergency departments, and book appointments at an ED of their choosing. The software architecture of this system consists of three critical microservices - User Management, ED Services, and Appointment Booking. This document includes information on the vital aspects of Mrs ED's software architecture, with the purpose of providing readers with a detailed understanding of the system's functionality and structure.
