@@ -1,4 +1,5 @@
 Document the plan and result of this review using the 6-step process on the Wiki.
+**note that the AD is designed for Maintainers and the stakeholders
 
 # 1. Purpose of the Review
 
