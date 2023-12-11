@@ -18,7 +18,7 @@ Welcome to the project-m1-team6 wiki!
 - [Architecture Tactics - Availability](https://github.com/uvic-teach/project-m1-team6/wiki/Architecture-Tactics-%E2%80%90-Availability)
 - [Design Patterns](https://github.com/uvic-teach/project-m1-team6/wiki/Design-Patterns)
 - [State Models](https://github.com/uvic-teach/project-m1-team6/wiki/State-Models)
-- [Activity Models](https://github.com/uvic-teach/project-m1-team6/wiki/Activity-Model)
+- [Activity Models](https://github.com/uvic-teach/project-m1-team6/wiki/Activity-Models)
 - [Contributions](https://github.com/uvic-teach/project-m1-team6/wiki/Contributions#milestone-3)
 
 
