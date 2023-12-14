@@ -12,21 +12,25 @@ The purpose of this review is to evaluate the AD to see if it is clear and effic
 
 # 2. Subject of the Review
 
-We are required to provide an Architecture documentation. Since this Architecture package supports maintainers who need to know more about the system, who did what, decomposition, interfaces, dependencies and rationale and constraints, we focused on adding the latest version of our Module and C&C views and diagrams which we did using Drawio tool. 
+We are required to provide an Architecture documentation. Since this Architecture package supports maintainers who need to know more about the system, who did what, decomposition, interfaces, dependencies and rationale and constraints, we focused on adding the latest version of our Module and C&C views and diagrams which we did using Drawio tool. We also added a bit of allocation views which are needed by maintainers but not as much as the other views.
 
 # 3. Question Set
 
-1. Question Set Name
+1. Question Set Name:
 Supporting Maintainers
 
-2. Purpose
-The purpose of this question set is to make sure our Architecture documentation captures the Maintainers needs and aligns with our purpose to support them.
+2. Purpose:
+The purpose of this question set is to make sure our Architecture documentation captures the Maintainers needs and aligns with our purpose to support them. We want to make sure this documentation contains enough information to help them fix bugs, maintain and enhance the system.
 
-3. Stakeholders and Concerns
+3. Stakeholders and Concerns:
+Maintainers are concerned are about knowing more about the system, finding and fixing bugs and maintaining and enhancing the system.
+
+4a. Questions:
 
 
 # 4. Details of the Review
 
+We were planning to meet with other teams to perform our review. we had our architecture documentation ready, our implementation code and the set of questions.
 
 # 5. Perform the Review
 N/A
