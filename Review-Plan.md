@@ -25,7 +25,21 @@ The purpose of this question set is to make sure our Architecture documentation 
 3. Stakeholders and Concerns:
 Maintainers are concerned are about knowing more about the system, finding and fixing bugs and maintaining and enhancing the system.
 
-4a. Questions:
+4. a. Questions:
+
+1) Is it easy to spot and fix a bug in the system?
+2) Are the module views clear and informative?
+3) Are the C&C views clear and informative?
+4) Are there enough C&C and module views?
+5) Does this documentation help you to know more about the system?
+6) Are you able to identify Decomposition, interfaces and dependencies?
+7) Are you able to identify Rationale and Constraints?
+
+4. b. Expected Answers:
+
+4. c. Criticality: 
+
+5. Advice
 
 
 # 4. Details of the Review
