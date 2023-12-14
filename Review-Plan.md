@@ -8,10 +8,21 @@ Maintainers: Responsible for fixing bugs and providing enhancements to the syste
 
 The purpose of this review is to evaluate the AD to see if it is clear and efficient enough to support maintainers in fixing bugs and providing enhancements to the system and to make sure it is well documented. We decided to choose the Software Architecture Analysis Method (SAAM) architecture evaluation method, which is scenario-based "targeted for evaluating a single architecture or making several architectures comparable using metrics such as coupling between architecture components. Several quality attributes can be addressed, depending on the type of scenarios that are created during the evaluation process. Case-studies where maintainability and usability are evaluated have been reported in, and modifiability, performance, reliability, and security are explicitly stated in". [1] 
 
+[1] https://www.rroij.com/open-access/comparison-of-software-architecture-evaluation-methodsfor-software-quality-attributes.php?aid=36949#:~:text=Architecture%20evaluation%20is%20performed%20by,part%20of%20a%20software%20system.
+
 # 2. Subject of the Review
 
+We are required to provide an Architecture documentation. Since this Architecture package supports maintainers who need to know more about the system, who did what, decomposition, interfaces, dependencies and rationale and constraints, we focused on adding the latest version of our Module and C&C views and diagrams which we did using Drawio tool. 
 
 # 3. Question Set
+
+1. Question Set Name
+Supporting Maintainers
+
+2. Purpose
+The purpose of this question set is to make sure our Architecture documentation captures the Maintainers needs and aligns with our purpose to support them.
+
+3. Stakeholders and Concerns
 
 
 # 4. Details of the Review
