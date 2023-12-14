@@ -34,8 +34,9 @@ Respondents: Maintainers
 3) Are the C&C views clear and informative?
 4) Are there enough C&C and module views?
 5) Does this documentation help you to know more about the system?
-6) Are you able to identify Decomposition, interfaces and dependencies?
-7) Are you able to identify Rationale and Constraints?
+6) Does the documentation provide clear guidelines for adding new features or modifying existing ones?
+7) Are you able to identify Decomposition, interfaces and dependencies?
+8) Are you able to identify Rationale and Constraints?
 
 4. b. Expected Answers:
 
