@@ -27,6 +27,8 @@ Maintainers are concerned are about knowing more about the system, finding and f
 
 4. a. Questions:
 
+Respondents: Maintainers
+
 1) Is it easy to spot and fix a bug in the system?
 2) Are the module views clear and informative?
 3) Are the C&C views clear and informative?
@@ -37,9 +39,13 @@ Maintainers are concerned are about knowing more about the system, finding and f
 
 4. b. Expected Answers:
 
+Maintainers should provide a convincing answer that the Architecture document supports them and fits their needs to maintain the system, otherwise they should provide a detailed answer of what is missing and what needs improvements.
+
 4. c. Criticality: 
 
-5. Advice
+Questions asking about the clarity and completeness of artifacts are the most critical.
+
+5. Advice:
 
 
 # 4. Details of the Review
