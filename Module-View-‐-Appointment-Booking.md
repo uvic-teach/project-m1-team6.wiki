@@ -26,6 +26,9 @@ This file is used for deployment configuration, how files and services are built
 Defines more complex API Endpoints related to deleting, modifying and adding to the appointments database.
 
 # Context Diagram
+![Entire System](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/entire_system.drawio.png)
+
+[Edit with draw.io](https://app.diagrams.net/?src=about#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fentire_system.drawio)
 
 # Variability Guide
 
