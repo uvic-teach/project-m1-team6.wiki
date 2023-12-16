@@ -29,3 +29,12 @@
 | Oliver | Design patterns, interface/controller implementation, frontend temporary page design|
 | Kai | Architecture Tactics Testing/Manifestation, User Management State model/description, Wiki Setup, Incremental Construction Goals |
 | Julian | Database setup, Azure app deployment, interface implementation, constructed service for user microservice|
+
+# Milestone 4
+| Team Member | Contributions |
+|:------------:|:------------|
+| Salma |  |
+| Emila |  |
+| Oliver | |
+| Kai |  |
+| Julian | |
