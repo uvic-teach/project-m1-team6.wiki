@@ -4,6 +4,23 @@
 
 # Element Catalog
 
+* program.cs:
+   - API Endpoints:
+   - Database Connection:
+   - Setup/Run Application:
+
+* startup.cs:
+   - Setup Service:
+
+* appsettings.json:
+
+* AppDbContext.cs:
+
+* main_misses-ed.yml:
+
+* AppointmentController.cs:
+
+
 # Context Diagram
 
 # Variability Guide
