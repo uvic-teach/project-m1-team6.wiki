@@ -8,12 +8,12 @@
 |API Endpoints        |Defined by program.cs. Uses setup service to |
 |Database connection  |Creates database connection|
 |Setup/Run application|Used by main yml to launch application|
-|Startup.cs           | |
+|Startup.cs           |Contains startup service |
 |Startup Service      |Uses appsettings.json and EDController.cs to set up microservice|
 |Appsettings.json     |Sets up logging preferences. Different log levels are for different components, and allows all hosts to access the application|
-|AppDbContext.cs      |Used by DB connection to create DB connection 
+|AppDbContext.cs      |Defines a DB context class. Used by DB connection to create DB connection.
 |main_misses-ed.yml   |Config file that describes how the server boots up the application
-|EDController.cs      |
+|EDController.cs      |Defines EDController API controller 
 
 # Context Diagram
 
