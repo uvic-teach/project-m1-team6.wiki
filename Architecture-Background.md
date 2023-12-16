@@ -13,6 +13,7 @@ The software architecture of Mrs ED is designed to enhance patient experiences a
 
 # Solution Background
 ## Architectural Approaches
+The MsED system was broken into 3 independently deployable microservices. Each microservice runs separate processes and allows the system to be scalable, resilient to failures, and promotes CI/CD. MsED uses the Model-View-Controller pattern (MVC) to ensure usability. Users can interact with the views through web components. The views use models defined by controllers.
 
 ## Mapping Requirements to Architecture
 *** 
