@@ -2,26 +2,44 @@
 ![Module View](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/User_Microservice_ModuleView.png)
 # Element Catalog
 
-**program.cs:**
+
+`startup.cs`:
+- Description: Configuration class for setting up and configuring services during application startup.
+- Responsibilities: Configuring database connections, services, middleware, and defining application startup behavior.
+
+Setup and Configuration:
+- Configures database connections and services.
+- Sets up Swagger for API documentation.
+- Defines middleware for HTTPS redirection, static files, and routing.
+- Manages application endpoints and authorization.
+
+`program.cs:`
    This file is the entry and starting point of a .NET application, it contains the code to create and configure the web application's host.
    - API Endpoints: Defines minimal API Endpoints. Those API Endpoints rely on the services set up in startup.cs. For example, one of the API requests for managing appointments might rely on a users database configured by Setup Service in the startup.cs file.
    - Database Connection: Setting up the database connection. which uses AppDbContext.cs to set up the defined schemas there.
    - Setup/Run Application: Initializing the application's run process.
 
-**startup.cs:**
-   - Setup Service: This file traditionally holds the configuration of services and the application request pipeline. The services set up here can include database contexts, middleware, authentication handlers, logging, and more. It uses the settings stored in appsettings.json to set up the service. It also uses the User API Endpoints defined in UserController.cs to have it ready when the program.cs files need to setup the API Endpoints.
 
-**appsettings.json:**
+
+`appsettings.json`:
    This file is a configuration file that can be used to store various application settings, such as database connection strings, service endpoints, and other application-specific settings.
 
-**AppDbContext.cs:**
-It defines the schema for the database and provides a programming interface for data access.
+`AppDbContext.cs`:
+- Description: Entity Framework DbContext class representing the application's database connection.
+- Responsibilities: Defines the database context, sets up the DbSet for User entities.
 
-**main_misses-ed.yml:**
-This file is used for deployment configuration, how files and services are built and run together. It uses the building and running commands and settings in Setup/Run Application in program.cs to setup the YML file that is going to run the application.
 
-**UserController.cs:**
-Defines more complex API Endpoints related to user authentication and users database.
+`main_misses-ed.yml`:
+- Description: config file that describes how the server boots up the application. Main entry point for the application.
+- Responsibilities: Configuring services, setting up the database, handling requests, and managing the application's lifecycle. Defines routes for controllers and sets up fallback to index.html
+
+`UserController.cs`:
+- Description: Controller responsible for handling user-related HTTP requests.
+- Responsibilities: Implements CRUD operations for user entities.
+- Implements methods for handling user-related HTTP requests.
+- Uses _UserService to interact with the user data.
+
+
 
 
 # Context Diagram
@@ -29,3 +47,4 @@ Defines more complex API Endpoints related to user authentication and users data
 # Variability Guide
 
 # Rationale
+
