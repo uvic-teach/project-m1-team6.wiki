@@ -17,15 +17,16 @@ Specify the remaining implementation goals for this second sprint. Implement the
 - Goal 5: Connect functionality to website
    - Completed. Page was created and integrated into the website page, navigable through buttons on the home page and Nav Bar
 
-- Complete Use Case #2 and Use Case #5
+- Goal 6: Complete Use Case #2 and Use Case #5
    - Completed. 
    - Use Case 2: Users can get to the appointment booking page through ED services. after selecting their preferred ED, the option to book an appointment is visible on the map.
    - Use Case 5: Users have the option to interact with the Mrs ED site as a guest user and can book an appointment without logging in
 
 
-### **Front End:**
-- Implement basic front end design and functionality on website page
-   - Completed. 
-- Connection to ED Services and Appointment Booking interfaces and databases
+### **Front End/Website:**
+- Goal 7: Implement basic front end design and functionality on website page
+   - Completed. Pages for the homepage, log-in page, and all three microservices have been completed and integrated into the Mrs ED site. All pages are functional and navigable through the navigation bar and buttons on the home page. 
+- Goal 8: Connection to ED Services and Appointment Booking interfaces and databases
+   - Completed. ED Services and Appointment booking microservices are implemented and connected to their database functionalities.
 
 
