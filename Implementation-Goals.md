@@ -1,5 +1,4 @@
-Specify the remaining implementation goals for this second sprint. Implement them and comment on the completion or reasons for not completing them.
-
+Remaining implementation goals for this second sprint. The original contruction goals can be found on the [Incremental Contruction](https://github.com/uvic-teach/project-m1-team6/wiki/Incremental-Construction) page
 
 # Construction Goals for Milestone 4
 
