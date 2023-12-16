@@ -35,6 +35,6 @@
 |:------------:|:------------|
 | Salma |  |
 | Emila | Documentation of C&C views, Module views, and Allocation view  |
-| Oliver | |
+| Oliver | Demonstration Video, Triage, Map, Appointments|
 | Kai | Wiki setup, Documentation Roadmap, Architecture Background, Views |
 | Julian | |
