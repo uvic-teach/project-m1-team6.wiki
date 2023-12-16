@@ -7,6 +7,8 @@ The system operates through three critical microservices: User Management, ED Se
 
 
 ## Context
+The software architecture of Mrs ED is designed to enhance patient experiences and optimize emergency department resources. Serving as a critical component in the healthcare ecosystem, it allows user-friendly interactions between patients and emergency services. The architecture ensures smooth data exchange, user authentication, and real-time retrieval of information. 
+
 ## Driving Requirements
 
 # Solution Background
