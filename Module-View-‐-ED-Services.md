@@ -2,6 +2,18 @@
 ![Module View](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/ED_Microservice_ModuleView.png)
 
 # Element Catalog
+| Element             | Description |
+|---------------------|-------------|
+|Program.cs           |Contains API endpoints, DB connection, setup/run application |
+|API Endpoints        |Defined by program.cs. Uses setup service to |
+|Database connection  |Creates database connection|
+|Setup/Run application|Used by main yml to launch application|
+|Startup.cs           | |
+|Startup Service      |Uses appsettings.json and EDController.cs|
+|Appsettings.json     |Sets up logging preferences. Different log levels are for different components, and allows all hosts to access the application|
+|AppDbContext.cs      |Used by DB connection to create DB connection 
+|main_misses-ed.yml   | 
+|EDController.cs      |
 
 # Context Diagram
 
