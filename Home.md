@@ -25,26 +25,7 @@ Welcome to the project-m1-team6 wiki!
 ## Milestone 4
 - [Architecture Documentation](https://github.com/uvic-teach/project-m1-team6/wiki/Architecture-Documentation)
 - [Review Plan](https://github.com/uvic-teach/project-m1-team6/wiki/Review-Plan)
-
-The following TODOs are for Views that will each have their own wiki page with the following 5 sections: Primary Presentation, Element Catalog, Context Diagram, Variability Guide, and Rationale.
-- TODO: Module View for Mrs ED (the entire system)
-- TODO: Module View for User Management
-- TODO: Module View for ED Services
-- TODO: Module View for Appointment Booking
-
-- TODO: C&C View: Component Diagram
-- TODO: C&C View: Activity Model
-- TODO: C&C View: User Management State Model
-- TODO: C&C View: ED Services State Model
-- TODO: C&C View: Appointment Booking State Model
-
-- TODO: Allocation View: Deployment Diagram
-
-- TODO: Plan and conduct the review of the architecture package
-     - See section 11.3 in "Documenting Software Architectures:Views and Beyond" for an example. 
-     - Document the plan and result of this review using the 6-step process on the Wiki.
-
-- TODO: rewrite the System Description. be more direct and adjust to fit our current system
+- [Demonstration Video](https://github.com/uvic-teach/project-m1-team6/wiki/Demonstration-Video)
 
 
 
