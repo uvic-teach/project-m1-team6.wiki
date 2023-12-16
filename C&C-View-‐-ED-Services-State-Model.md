@@ -12,7 +12,8 @@
 |Displaying ED options to user       |Shows the ED results to users
 
 # Context Diagram
-N/A
+![Context Diagram](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/contextDiagram1.drawio.png?raw=true)
+[Edit with draw.io](https://app.diagrams.net/#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fdiagrams%2FcontextDiagram1.drawio.png)
 
 # Variability Guide
 N/A
