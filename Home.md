@@ -24,7 +24,7 @@ Welcome to the project-m1-team6 wiki!
 
 ## Milestone 4
 - [Architecture Documentation](https://github.com/uvic-teach/project-m1-team6/wiki/Architecture-Documentation)
-   - ** Use the Sidebar to navigate through the Documentation Package -->
+   - Use the Sidebar to navigate through the Documentation Package -->
 - [Review Plan](https://github.com/uvic-teach/project-m1-team6/wiki/Review-Plan)
 - [Implementation Goals](https://github.com/uvic-teach/project-m1-team6/wiki/Implementation-Goals)
 - [Demonstration Video](https://github.com/uvic-teach/project-m1-team6/wiki/Demonstration-Video)
