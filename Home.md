@@ -26,8 +26,10 @@ Welcome to the project-m1-team6 wiki!
 - [Architecture Documentation](https://github.com/uvic-teach/project-m1-team6/wiki/Architecture-Documentation)
    - ** Use the Sidebar to navigate through the Documentation Package -->
 - [Review Plan](https://github.com/uvic-teach/project-m1-team6/wiki/Review-Plan)
+- [Implementation Goals](https://github.com/uvic-teach/project-m1-team6/wiki/Implementation-Goals)
 - [Demonstration Video](https://github.com/uvic-teach/project-m1-team6/wiki/Demonstration-Video)
 - [Contributions](https://github.com/uvic-teach/project-m1-team6/wiki/Contributions#milestone-4)
+
 
 
 
