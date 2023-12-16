@@ -34,7 +34,7 @@
 | Team Member | Contributions |
 |:------------:|:------------|
 | Salma |  |
-| Emila |  |
+| Emila | C&C Views, Allocation view, Module views  |
 | Oliver | |
-| Kai |  |
+| Kai | Wiki setup, Documentation Roadmap, Architecture Background, Views |
 | Julian | |
