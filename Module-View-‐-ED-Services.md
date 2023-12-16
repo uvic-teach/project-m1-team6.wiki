@@ -9,10 +9,10 @@
 |Database connection  |Creates database connection|
 |Setup/Run application|Used by main yml to launch application|
 |Startup.cs           | |
-|Startup Service      |Uses appsettings.json and EDController.cs|
+|Startup Service      |Uses appsettings.json and EDController.cs to set up microservice|
 |Appsettings.json     |Sets up logging preferences. Different log levels are for different components, and allows all hosts to access the application|
 |AppDbContext.cs      |Used by DB connection to create DB connection 
-|main_misses-ed.yml   | 
+|main_misses-ed.yml   |Config file that describes how the server boots up the application
 |EDController.cs      |
 
 # Context Diagram
