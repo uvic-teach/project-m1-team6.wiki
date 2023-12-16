@@ -56,6 +56,7 @@
 [Edit with draw.io](https://app.diagrams.net/?src=about#Huvic-teach%2Fproject-m1-team6%2Fmain%2Fentire_system.drawio)
 
 # Variability Guide
+N/A
 
 # Rationale
-
+The final design of the user management microservice implemented google authentication for the creation of user accounts. This decision, chosen over alternatives like email-based logins or account setup saved through Mrs ED, aligns with user preferences and reduces credential management. The choice considers the widespread use of Google accounts, ensuring a familiar experience for many users. Privacy and security constraints were addressed, making this decision a user-friendly and secure solution. Additionally, the guest user option is available for users who prefer not to log in.
