@@ -4,3 +4,5 @@ This video demonstrates the completed implementation of the Mrs ED site. The lin
 
 Here is the link to the video demonstration of the Mrs ED system:
 [Demonstration Video](https://github.com/uvic-teach/project-m1-team6/blob/main/diagrams/mrs_ed.mov)
+
+Here is the link to our repository: [Mrs ED Development Repository](https://github.com/islandj123/SENG350/tree/development)
