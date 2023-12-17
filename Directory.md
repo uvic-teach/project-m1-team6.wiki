@@ -1,6 +1,9 @@
 
-## Index/Glossary
-ED - Emergency Department
+## Glossary
+| Term | Definition| 
+|:------------:|:------------|
+|ED | Emergency Department|
+|||
 
 
 ## References
