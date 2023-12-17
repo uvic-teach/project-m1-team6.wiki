@@ -19,6 +19,7 @@ Welcome to the project-m1-team6 wiki!
 - [Design Patterns](https://github.com/uvic-teach/project-m1-team6/wiki/Design-Patterns)
 - [State Models](https://github.com/uvic-teach/project-m1-team6/wiki/State-Models)
 - [Activity Models](https://github.com/uvic-teach/project-m1-team6/wiki/Activity-Models)
+- [Implementation Documentation](https://github.com/uvic-teach/project-m1-team6/wiki/Implementation-Documentation)
 - [Contributions](https://github.com/uvic-teach/project-m1-team6/wiki/Contributions#milestone-3)
 
 
