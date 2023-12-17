@@ -17,6 +17,8 @@
 
 - [Allocation View - Deployment Diagram](https://github.com/uvic-teach/project-m1-team6/wiki/Allocation-View-%E2%80%90-Deployment-Diagram)
 
+### [Relations Among Views](https://github.com/uvic-teach/project-m1-team6/wiki/Relations-Among-Views)
+
 
 ### [Rationale and Directory](https://github.com/uvic-teach/project-m1-team6/wiki/Rationale-and-Directory/_edit)
 ## [Review Plan](https://github.com/uvic-teach/project-m1-team6/wiki/Review-Plan)
